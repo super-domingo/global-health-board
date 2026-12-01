@@ -1,8 +1,22 @@
 {
- "updatedAt": "2026-11-29T21:41:51Z",
- "briefing_date": "2026-11-30",
- "briefing_ko": "지난 주말 새 소식은 소규모였다. 독일은 화상진료 환자 인증 수가를 2028년까지 연장하고 라이프치히대병원이 임상의사결정지원 도구를 오픈소스로 공개했으며, 브라질에서는 의료기관 AI 도입률(18%)과 북·북동부 원격진단 현황 조사가 나왔다. 다가오는 행사: RSNA 2026(시카고)·JP모건 헬스케어(1월 11일)·CES 2027(1월 6일).",
+ "updatedAt": "2026-12-01T21:42:42Z",
+ "briefing_date": "2026-12-02",
+ "briefing_ko": "브라질 MV가 1~9월 매출 6.4억 헤알을 기록하며 2027년 10억 헤알 목표를 밝혔고, 독일은 화상진료 환자 인증 가산수수료를 2028년까지 연장했다. 한국 식약처는 약물-디지털치료제 병용 허가에 실사용데이터(RWE) 검토를 도입하고, 프랑스 보르도대병원은 사이버공격으로 환자기록 일부가 유출됐다. 다가오는 행사: MTAA 메드테크 콘퍼런스 2027(시드니, 3월 2~3일).",
  "items": [
+  {
+   "country": "AU",
+   "category": "event",
+   "importance": "medium",
+   "date": "2027-03-02",
+   "date_end": "2027-03-03",
+   "city_ko": "시드니",
+   "title_ko": "豪 MTAA 메드테크 콘퍼런스 2027, 시드니 개최",
+   "summary_ko": "호주 의료기기산업협회(MTAA)가 ICC 시드니에서 여는 메드테크 콘퍼런스. 2026년 10월에서 2027년 3월 2~3일로 일정이 옮겨졌다. 의료기술 혁신과 산업 전략을 논의한다.",
+   "source": "MTAA",
+   "url": "https://www.mtaa.org.au/events/mtaa-medtech-conference-2027",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "ev-AU-2027-03-02-1"
+  },
   {
    "country": "GB",
    "category": "event",
@@ -312,6 +326,102 @@
    "id": "ev-SG-2026-12-02-1"
   },
   {
+   "country": "BR",
+   "category": "company",
+   "importance": "medium",
+   "date": "2026-12-01",
+   "title_ko": "브라질 MV, 1~9월 매출 6.4억 헤알…2027년 10억 목표",
+   "summary_ko": "중남미 최대 헬스테크 MV가 1~9월 약 6억4300만 헤알 매출을 기록했다. 신규 고객 307곳과 1억7600만 헤알의 신규 판매가 성장을 이끌었다. 올해 매출 8억5000만 헤알 이상, 2027년 10억 헤알을 목표로 한다.",
+   "source": "Saúde Digital News",
+   "url": "https://saudedigitalnews.com.br/01/12/2026/mv-fatura-mais-de-r643-milhoes-de-janeiro-a-setembro-de-2026-e-mira-r-1-bilhao-ate-2027",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "BR-2026-12-01-1"
+  },
+  {
+   "country": "BR",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-01",
+   "title_ko": "브라질 메메드, 신임 최고제품책임자(CPO) 영입",
+   "summary_ko": "디지털 처방 플랫폼 메메드가 기라르메 세아브라를 CPO로 영입했다. 5월 8000만 헤알 투자 유치 이후 처방을 넘어 디지털 헬스 인프라로 확장하는 전략의 일환이다.",
+   "source": "Saúde Digital News",
+   "url": "https://saudedigitalnews.com.br/01/12/2026/healthtech-anuncia-guilherme-seabra-como-chief-product-officer-cpo",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "BR-2026-12-01-2"
+  },
+  {
+   "country": "DE",
+   "category": "policy",
+   "importance": "low",
+   "date": "2026-12-01",
+   "title_ko": "獨 소비자단체, ePA 청구데이터 오류 정정 절차 요구",
+   "summary_ko": "독일 연방소비자단체연합(vzbv)이 전자환자기록(ePA)의 부정확한 청구 데이터·진단이 보험 가입 등에서 피해를 줄 수 있다며 간편한 정정 절차를 요구했다. 보험사의 개인 위험 분석은 충분한 설명 후 동의를 전제로 해야 한다고 밝혔다.",
+   "source": "Deutsches Ärzteblatt",
+   "url": "https://www.aerzteblatt.de/themen/digitalisierung/elektronische-patientenakte-verbraucherzentrale-warnt-vor-beschranktem-aussagewert-von-abrechnungsdaten-56549884-4b59-45d8-8aa9-e7d6ec3940f6",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "DE-2026-12-01-1"
+  },
+  {
+   "country": "DE",
+   "category": "policy",
+   "importance": "low",
+   "date": "2026-12-01",
+   "title_ko": "獨 내과학회, 생성형 AI 신중 사용 촉구",
+   "summary_ko": "독일내과학회(DGIM)가 의사 감독 없는 자율 의료 판단과 응급 상황에서의 생성형 AI 사용은 아직 위험하다고 밝혔다. 진료문서 작성 등에는 유용하나 감별진단·치료 제안은 반드시 의사가 검증해야 하며, 의사 AI 역량 격차 해소와 면허 규정 반영을 제안했다.",
+   "source": "Deutsches Ärzteblatt",
+   "url": "https://www.aerzteblatt.de/themen/digitalisierung/dgim-mahnt-zu-besonnenem-einsatz-von-kunstlicher-intelligenz-df10f8c9-4d87-43a2-a508-8b0b27871e56",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "DE-2026-12-01-2"
+  },
+  {
+   "country": "FR",
+   "category": "company",
+   "importance": "medium",
+   "date": "2026-12-01",
+   "title_ko": "佛 보르도대병원 사이버공격, 환자기록 일부 유출",
+   "summary_ko": "프랑스 보르도대학병원이 11월 23일 사이버공격으로 약 30GB 데이터가 유출됐다고 확인했다. 전자환자기록 약 2GB가 포함됐으며, 랜섬웨어 조직은 수백만 건의 환자 정보를 공개했다고 주장한다. 병원은 CNIL에 신고하고 위기대응반을 가동했다.",
+   "source": "Egora",
+   "url": "https://www.egora.fr/actus-pro/judiciaire/cyberattaque-contre-le-chu-de-bordeaux-des-donnees-patients-et-administratives",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "FR-2026-12-01-1"
+  },
+  {
+   "country": "FR",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-01",
+   "title_ko": "佛 칼럼, 의료 디지털 장애 시 진료 지속성 경고",
+   "summary_ko": "디지털 의존이 커진 의료현장에서 네트워크 장애·사이버공격·클라우드 중단 시 의료진이 디지털 없이 안전하게 진료할 수 있는지 묻는 기고다. 복구 계획에만 치중하지 말고 중단 중 환자 안전과 이후 데이터 정합을 준비해야 하며, AI 도구 의존도 같은 위험이라고 지적한다.",
+   "source": "Egora",
+   "url": "https://www.egora.fr/actus-pro/sante-numerique/le-jour-ou-le-numerique-sarretera-saurons-nous-encore-soigner-sans-lui",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "FR-2026-12-01-2"
+  },
+  {
+   "country": "KR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-01",
+   "title_ko": "식약처, 약물-디지털치료제 병용 허가에 RWE 검토",
+   "summary_ko": "식약처가 약물과 디지털치료제 병용 제품 허가에 실사용데이터(RWE)로 임상시험을 대체할 수 있는지 검토 중이다. 10월 심사 규정을 마련하고 제품별 심사팀을 꾸렸으며 대웅·한미·한독 등과 협의했다. 임상 의무화 여부는 아직 결정되지 않았다.",
+   "source": "Korea Biomedical Review",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34046",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "KR-2026-12-01-1"
+  },
+  {
+   "country": "KR",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-01",
+   "title_ko": "HK이노엔·카카오헬스케어, 덱스콤 G7 국내 판매 제휴",
+   "summary_ko": "HK이노엔이 카카오헬스케어와 덱스콤 G7 연속혈당측정기 국내 유통 계약을 맺었다. 판매는 HK이노엔이, 공급과 파스타 AI 앱 연계 디지털 헬스 서비스는 카카오헬스케어가 맡는다. 이달부터 CGM 건강보험 적용이 일부 중증 2형 당뇨 환자로 확대된다.",
+   "source": "Korea Biomedical Review",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34039",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "KR-2026-12-01-2"
+  },
+  {
    "country": "KR",
    "category": "event",
    "importance": "low",
@@ -324,6 +434,30 @@
    "url": "https://digitalhealthkorea.or.kr/",
    "collected_at": "2026-10-27T14:50:00+09:00",
    "id": "ev-KR-2026-11-30-1"
+  },
+  {
+   "country": "AU",
+   "category": "company",
+   "importance": "medium",
+   "date": "2026-11-30",
+   "title_ko": "豪 해리슨AI, X선·CT 통합 영상 AI 모델 공개",
+   "summary_ko": "해리슨닷AI가 2D X선과 3D CT 판독 보고서를 하나의 모델로 작성하는 Harrison.Rad 2 연구 프리뷰를 공개했다. 에이전트형 AI 받아쓰기·보고 시스템 FrontierOS도 함께 내놓았다.",
+   "source": "Pulse+IT",
+   "url": "https://www.pulseit.news/australian-digital-health/harrison-ai-launches-unified-x-ray-and-ct-model/",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "AU-2026-11-30-1"
+  },
+  {
+   "country": "AU",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-11-30",
+   "title_ko": "豪 핫독, AI 문서 어시스턴트 출시",
+   "summary_ko": "핫독이 베스트프랙티스 사용 의원을 위한 AI 문서 어시스턴트를 출시했다. 의뢰서·검사결과·전문의 서신 등 수신 문서를 읽고 핵심 정보를 추출해 환자와 매칭하고 분류를 제안한다.",
+   "source": "Pulse+IT",
+   "url": "https://www.pulseit.news/australian-digital-health/hotdoc-launches-ai-powered-doc-assistant/",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "AU-2026-11-30-2"
   },
   {
    "country": "US",
@@ -401,6 +535,30 @@
   },
   {
    "country": "DE",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-11-27",
+   "title_ko": "獨, 화상진료 환자 인증 가산수수료 2028년까지 연장",
+   "summary_ko": "독일 확대평가위원회가 법정 건강보험 측 반대에도 화상진료 시 환자 인증 가산수수료(GOP 01444)를 2028년 말까지 연장하기로 의결했다. 최근 분기에 내원하지 않은 환자는 보험 정보를 수기 입력해야 하며, 2028년 9월 30일까지 재연장 여부를 결정한다.",
+   "source": "Deutsches Ärzteblatt",
+   "url": "https://www.aerzteblatt.de/themen/digitalisierung/videosprechstunde-zuschlag-fur-authentifizierung-von-patienten-verlangert-0e26777e-d174-4661-82f9-cee869b71e90",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "DE-2026-11-27-2"
+  },
+  {
+   "country": "AU",
+   "category": "policy",
+   "importance": "low",
+   "date": "2026-11-27",
+   "title_ko": "豪 디지털보건청 이사회 의장에 제인 홀턴 임명",
+   "summary_ko": "전 보건부·재무부 장관(차관급) 제인 홀턴 교수가 호주 디지털보건청(ADHA) 이사회 의장에 임명됐다. 11월 23일부터 임기가 시작되며 린 맥그래스 전 의장의 후임이다.",
+   "source": "Pulse+IT",
+   "url": "https://www.pulseit.news/australian-digital-health/jane-halton-appointed-adha-board-chair/",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "AU-2026-11-27-2"
+  },
+  {
+   "country": "DE",
    "category": "company",
    "importance": "low",
    "date": "2026-11-26",
@@ -410,6 +568,18 @@
    "url": "https://www.aerzteblatt.de/news/open-source-uniklinik-leipzig-stellt-sein-klinisches-entscheidungs-unterstutzungssystem-zur-verfugung-9daf50c6-24a9-44f0-bf12-2aea69a89118",
    "collected_at": "2026-11-30T06:41:51+09:00",
    "id": "DE-2026-11-26-1"
+  },
+  {
+   "country": "BR",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-11-26",
+   "title_ko": "브라질 웰론, AI로 예약 부도 줄이는 '웰론 펄스' 소개",
+   "summary_ko": "웰론의 웰론 펄스는 예약 이력을 분석해 결석 가능성이 높은 환자를 예측하고 확인·재예약을 자동화한다. 왓츠앱으로 검사 준비 안내도 보낸다.",
+   "source": "Saúde Digital News",
+   "url": "https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude/",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "BR-2026-11-26-1"
   },
   {
    "country": "BR",
@@ -494,6 +664,18 @@
    "url": "https://www.pulseit.news/australian-digital-health/final-call-for-feedback-on-national-ai-guidance/",
    "collected_at": "2026-11-27T06:42:01+09:00",
    "id": "AU-2026-11-25-1"
+  },
+  {
+   "country": "SG",
+   "category": "company",
+   "importance": "medium",
+   "date": "2026-11-25",
+   "title_ko": "싱가포르 보건부, 개편 헬스허브 앱 출시",
+   "summary_ko": "싱가포르 보건부가 개편된 헬스허브를 출시했다. 여러 폴리클리닉 예약, 만성질환 약 택배, 건강정보 통합 조회와 통합 결제를 지원하고 보호자가 최대 2명의 프로필을 볼 수 있다. 기존 클러스터 앱은 2027년 2월 말까지 단계적으로 폐지된다.",
+   "source": "싱가포르 보건부(MOH)",
+   "url": "https://www.moh.gov.sg/newsroom/speech-by-mr-ong-ye-kung--minister-for-health-and-coordinating-minister-for-social-policies--at-the-launch-of-the-enhanced-healthhub--25-november-2026-/",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "SG-2026-11-25-1"
   },
   {
    "country": "DE",
@@ -592,6 +774,18 @@
    "url": "https://www.aerzteblatt.de/news/haus-und-facharzte-wollen-digitale-terminvergabe-selbst-in-die-hand-nehmen-cfdda3bc-7a9d-4ffd-941f-5b599e54f4d1",
    "collected_at": "2026-11-30T06:41:51+09:00",
    "id": "DE-2026-11-24-1"
+  },
+  {
+   "country": "US",
+   "category": "company",
+   "importance": "medium",
+   "date": "2026-11-24",
+   "title_ko": "美 GE헬스케어, RSNA 앞두고 CT·AI 포트폴리오 확대",
+   "summary_ko": "GE헬스케어가 RSNA 2026을 앞두고 신형 CT 플랫폼 Revolution Altitude와 광자계수 CT Photonova Spectra, AI 후처리 도구를 공개했다. Altitude는 CE 인증을 받았고 FDA 510(k) 심사 대기 중이다.",
+   "source": "HIT Consultant",
+   "url": "https://hitconsultant.net/2026/11/24/ge-healthcare-expands-ct-portfolio-revolution-altitude-ct-one-aw-one-rsna-2026/",
+   "collected_at": "2026-12-02T06:42:42+09:00",
+   "id": "US-2026-11-24-2"
   },
   {
    "country": "GB",
@@ -759,210 +953,6 @@
   },
   {
    "country": "DE",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-11-18",
-   "title_ko": "獨 내과학회, 생성형 AI 의료 활용 기준 입장문 발표",
-   "summary_ko": "독일내과학회(DGIM)가 의료 분야 생성형 AI 활용 틀을 담은 입장문을 냈다. 의료적으로 의미 있는 AI 산출물은 의사가 검토해야 하며, 진단·치료계획 등 고위험 용도는 검증·규제된 시스템에서만 허용해야 한다고 밝혔다. 의료기관의 거버넌스·교육·모니터링 체계와 임상 근거 생성도 요구했다.",
-   "source": "Deutsches Ärzteblatt",
-   "url": "https://www.aerzteblatt.de/news/generative-ki-in-der-medizin-dgim-pocht-auf-nutzen-und-sicherheitsnachweise-628b1653-1f13-438d-b118-8a070e159aea",
-   "collected_at": "2026-11-20T06:42:37+09:00",
-   "id": "DE-2026-11-18-1"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "high",
-   "date": "2026-11-18",
-   "title_ko": "美 혼헬스, 2억2,800만 달러 조달…장수 건강관리 확장",
-   "summary_ko": "의사 주도 장수·건강 최적화 플랫폼 혼헬스가 시리즈A 연장 2,800만 달러와 제너럴 캐털리스트의 성장금융 2억 달러 등 총 2억2,800만 달러를 확보했다. 대사·염증·면역 프로그램과 전신 MRI 등 정밀 진단, 임상시험 연구 인프라 구축에 쓸 계획이다.",
-   "source": "The SaaS News",
-   "url": "https://www.thesaasnews.com/news/hone-health-raises-228m-series-a-growth-round/",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "US-2026-11-18-1"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-11-18",
-   "title_ko": "美 비보케어·온포인트 헬스케어, 합병 발표",
-   "summary_ko": "원격 환자 모니터링 업체 비보케어와 진료 후 문서·행정 AI 업체 온포인트가 합병했다. 대면 진료와 진료 사이 모니터링을 연결하는 플랫폼이며 재무 조건은 비공개다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/11/18/vivo-care-onpoint-healthcare-partners-combine-unify-office-visit-remote-care/",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "US-2026-11-18-2"
-  },
-  {
-   "country": "CA",
-   "category": "investment",
-   "importance": "medium",
-   "date": "2026-11-18",
-   "title_ko": "加 LGI, EMR 업체 QHR 테크놀로지스 인수",
-   "summary_ko": "LGI 헬스케어 솔루션즈가 아쿠로(Accuro) EMR 개발사 QHR을 인수해 1차 의료 시장으로 확장한다. 아쿠로는 캐나다 약 2만5천 명의 의료진이 쓰며 인수 금액은 공개되지 않았다.",
-   "source": "Canadian Healthcare Technology",
-   "url": "https://www.canhealth.com/2026/11/18/lgi-buys-emr-firm-qhr-technologies/",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "CA-2026-11-18-1"
-  },
-  {
-   "country": "CA",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-11-18",
-   "title_ko": "加 노바스코샤, EMR 3단계 가동…서부·동부·북부 확대",
-   "summary_ko": "노바스코샤주가 'One Person One Record' EMR의 마지막 단계로 서부·동부·북부 보건권역에서 가동을 시작했다. 전환 기간 일부 농촌 응급실 운영시간이 조정되며, 지역 의사 연결 미비 등 한계도 지적된다.",
-   "source": "Canadian Healthcare Technology",
-   "url": "https://www.canhealth.com/2026/11/18/ns-launches-third-phase-of-emr-rollout/",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "CA-2026-11-18-2"
-  },
-  {
-   "country": "BR",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-11-18",
-   "title_ko": "伯 원격진료 20% 증가, 결석률은 대면의 3배",
-   "summary_ko": "보아콘술타 플랫폼의 원격진료 예약이 2만5,500건에서 3만500건으로 20% 늘었으나 결석률은 26%로 대면(8%)의 3배 이상이었다. 픽세온 측은 알림·사전 확인 등 관리 지표 도입을 권고했다.",
-   "source": "Saúde Digital News",
-   "url": "https://saudedigitalnews.com.br/18/11/2026/teleconsultas-crescem-20-mas-taxa-de-faltas-e-mais-de-tres-vezes-maior-que-no-atendimento-presencial/",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "BR-2026-11-18-1"
-  },
-  {
-   "country": "GB",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-11-18",
-   "title_ko": "英 블랙컨트리 NHS, 300만 파운드 원격모니터링 입찰",
-   "summary_ko": "블랙컨트리 지역 NHS 트러스트들이 총 300만 파운드 규모의 원격모니터링·가상병동 플랫폼 공동 입찰을 냈다. 초기 4개 트러스트가 참여하고 계약은 2027년 4월부터 2030년 3월까지이며, 입찰 마감은 12월 14일이다.",
-   "source": "HTN",
-   "url": "https://htn.co.uk/2026/11/18/the-black-country-launches-multi-trust-3m-remote-monitoring-and-virtual-ward-procurement/",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "GB-2026-11-18-1"
-  },
-  {
-   "country": "KR",
-   "category": "investment",
-   "importance": "medium",
-   "date": "2026-11-18",
-   "title_ko": "복지부, 헬스케어 AI 투자 포럼…정책펀드 연계",
-   "summary_ko": "보건복지부가 18일 정책펀드 운용사 5곳과 의료AI 기업 등 150여 명이 참석한 헬스케어 AI 투자 포럼을 열었다. 서울대병원과 프리미어파트너스는 의료AI 기업 발굴·투자 업무협약을 맺었고, 복지부는 포럼 정례화와 공공의료 AI 고속도로의 2027년 35개·2029년 72개 병원 확대 계획을 밝혔다.",
-   "source": "파이낸셜뉴스",
-   "url": "https://www.fnnews.com/news/202611181503076547",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "KR-2026-11-18-1"
-  },
-  {
-   "country": "DE",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-11-18",
-   "title_ko": "獨 비트콤 조사, 15% AI 챗봇을 의료진보다 신뢰",
-   "summary_ko": "비트콤 조사에서 독일인 15%가 의료 정보에 대해 AI 챗봇을 의료진보다 더 신뢰한다고 답했고 5명 중 1명은 AI 검색 후 의사 조언을 무시한 적이 있다. 전자건강기록(ePA) 이용자의 88%는 건강 데이터 접근이 쉬워졌다고 평가했으며, 기록 입력 속도 개선 요구가 컸다.",
-   "source": "APOTHEKE ADHOC",
-   "url": "https://www.apotheke-adhoc.de/nachrichten/detail/panorama/gesundheitsfragen-ki-vor-arzt-empfehlung/print.html",
-   "collected_at": "2026-11-25T06:42:25+09:00",
-   "id": "DE-2026-11-18-2"
-  },
-  {
-   "country": "KR",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-11-18",
-   "title_ko": "식약처, 디지털의료제품 업계 간담회…AI 규제 부담 논의",
-   "summary_ko": "식약처가 17일 2027년 디지털의료제품 정책 방향 기업간담회를 열었다. 업계는 AI 소프트웨어 추가 시 하드웨어 표시사항 변경, 사이버보안 심사자료, 저위험 AI 기능의 DGMP 적용 등을 문제로 제기했고 식약처는 2027년 중 검토하겠다고 밝혔다.",
-   "source": "메디게이트뉴스",
-   "url": "https://www.medigatenews.com/news/2132672376",
-   "collected_at": "2026-11-25T06:42:25+09:00",
-   "id": "KR-2026-11-18-2"
-  },
-  {
-   "country": "BR",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-11-17",
-   "title_ko": "브라질 AI Pathology, 피부과 AI 플랫폼 '네보 비전' 출시",
-   "summary_ko": "AI Pathology가 컴퓨터 비전과 3D 신체 지도, 임상 리포트를 결합한 웹 기반 피부과 플랫폼 네보 비전을 출시했다. 기존 피부경 이미지로 병변을 추적하고 조직검사 결과와 연동한다. 12월 31일까지 가입한 피부과 의사에게 12개월 무료 이용권을 준다.",
-   "source": "Saúde Digital News",
-   "url": "https://saudedigitalnews.com.br/17/11/2026/nevo-vision-integra-inteligencia-artificial-e-gestao-de-dados-clinicos-na-dermatologia/",
-   "collected_at": "2026-11-18T06:42:30+09:00",
-   "id": "BR-2026-11-17-1"
-  },
-  {
-   "country": "KR",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-11-17",
-   "title_ko": "식약처, 디지털의료제품 2027 정책 업계 간담회",
-   "summary_ko": "식약처가 11월 17일 서울 양재에서 디지털의료기기·디지털융합의약품 업계 간담회를 열어 2027년 정책 방향에 대한 현장 의견을 수렴했다. 올해 제도 운영 성과를 공유하고 융합의약품 정책 설명과 질의응답을 진행했으며, 수렴한 의견은 내년 정책에 반영할 방침이다.",
-   "source": "약사공론",
-   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=549188",
-   "collected_at": "2026-11-18T06:42:30+09:00",
-   "id": "KR-2026-11-17-1"
-  },
-  {
-   "country": "AU",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-11-17",
-   "title_ko": "豪 보건부, 국가 의약품 기록 2027년 말까지 단계 도입",
-   "summary_ko": "호주 보건·장애·고령부가 National Medicines Symposium 2026에서 환자의 의약품 정보를 의료 환경 전반에서 하나로 볼 수 있는 National Medicines Record 구축 현황을 설명했다. 이 기록은 2027년 말까지 단계적으로 도입될 예정이다.",
-   "source": "Pulse+IT",
-   "url": "https://www.pulseit.news/australian-digital-health/national-medicines-record-update-ai-risks-explored-at-symposium/",
-   "collected_at": "2026-11-18T06:42:30+09:00",
-   "id": "AU-2026-11-17-1"
-  },
-  {
-   "country": "GB",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-11-17",
-   "title_ko": "英 정부, NHS 팔란티어 데이터플랫폼 계약 2029년 3월 종료",
-   "summary_ko": "영국 정부가 NHS 잉글랜드의 팔란티어 연합데이터플랫폼(FDP) 계약을 2029년 3월에 종료하기로 했다. 해지 조항 시점보다 2년 늦춰 자국 기업이 대안을 입찰할 시간을 주려는 취지다. 제임스 프리스 보건부 차관은 내년 하반기 신규 조달을 시작한다고 밝혔으나 팔란티어의 입찰 가능 여부는 말하지 않았다.",
-   "source": "pharmaphorum",
-   "url": "https://pharmaphorum.com/news/uk-sets-2029-timeline-end-palantirs-nhs-contract",
-   "collected_at": "2026-11-20T06:42:37+09:00",
-   "id": "GB-2026-11-17-1"
-  },
-  {
-   "country": "SG",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-11-17",
-   "title_ko": "싱가포르 보건부, 연구 현장 적용·AI 지침 강조",
-   "summary_ko": "라하유 마흠 국무장관이 혁신 콘퍼런스 연설에서 가치 기반 의료와 연구의 현장 적용을 강조했다. 개정 의료 AI 지침(AIHGle 2.0)은 임상 감독과 AI 전 주기의 책임 분담을 강조하며, 45만 명 전장유전체 분석 사업도 언급했다.",
-   "source": "싱가포르 보건부(MOH)",
-   "url": "https://www.moh.gov.sg/newsroom/speech-by-mdm-rahayu-mahzam--minister-of-state--ministry-of-digital-development-and-information---ministry-of-health--at-the-global-innovation-conference-for-research--policy--and-practice--17-november-2026/",
-   "collected_at": "2026-11-20T06:42:37+09:00",
-   "id": "SG-2026-11-17-1"
-  },
-  {
-   "country": "CH",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-11-17",
-   "title_ko": "瑞 인디비, 英 코지탯 인수로 뇌 AI 강화",
-   "summary_ko": "스위스 뉴로테크 기업 인디비가 임페리얼칼리지 스핀아웃인 영국 코지탯을 인수했다. EEG 신호로 인지 기능을 해독하는 딥러닝 모델을 확보해 알츠하이머 치료제 효과 측정을 강화한다. 인수가는 공개되지 않았다.",
-   "source": "Startupticker.ch",
-   "url": "https://startupticker.ch/en/news/indivi-strengthens-ai-capabilities-for-brain-analysis-with-cogitat-acquisition",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "CH-2026-11-17-1"
-  },
-  {
-   "country": "KR",
-   "category": "investment",
-   "importance": "medium",
-   "date": "2026-11-17",
-   "title_ko": "숨빗AI, 시리즈A 120억 원 유치…생성형 AI 영상판독",
-   "summary_ko": "생성형 AI 의료영상 판독 기업 숨빗AI가 SV인베스트먼트 주도로 120억 원 시리즈A를 유치했다. 스케일업 TIPS 선정을 포함해 총 150억 원을 확보했으며, 흉부 X-ray에서 CT·MRI로 제품을 확장해 2027년 CT 제품 출시와 RSNA 2026 데뷔를 목표로 한다.",
-   "source": "디지털투데이",
-   "url": "https://www.digitaltoday.co.kr/en/view/126670/soombit-ai-raises-12-billion-won-in-series-a-to-expand-generative-ai-medical-imaging-reads",
-   "collected_at": "2026-11-27T06:42:01+09:00",
-   "id": "KR-2026-11-17-2"
-  },
-  {
-   "country": "DE",
    "category": "event",
    "importance": "high",
    "date": "2026-11-16",
@@ -988,34 +978,6 @@
    "url": "https://www.compamed-tradefair.com/",
    "collected_at": "2026-10-27T18:20:10+09:00",
    "id": "ev-DE-2026-11-16-2"
-  },
-  {
-   "country": "CA",
-   "category": "event",
-   "importance": "medium",
-   "date": "2026-11-16",
-   "date_end": "2026-11-18",
-   "city_ko": "밴쿠버",
-   "title_ko": "캐나다 인포웨이 파트너십 콘퍼런스 밴쿠버 개최",
-   "summary_ko": "캐나다 헬스 인포웨이가 주최하는 디지털헬스 콘퍼런스가 JW 매리어트 파크 밴쿠버에서 열린다. 캐나다 주요 디지털헬스 행사 중 하나다.",
-   "source": "Canada Health Infoway",
-   "url": "https://www.infoway-inforoute.ca/en/featured-initiatives/partnership-conference/become-a-sponsor",
-   "collected_at": "2026-10-28T06:43:20+09:00",
-   "id": "ev-CA-2026-11-16-1"
-  },
-  {
-   "country": "US",
-   "category": "event",
-   "importance": "high",
-   "date": "2026-11-15",
-   "date_end": "2026-11-18",
-   "city_ko": "라스베이거스",
-   "title_ko": "HLTH 2026, 라스베이거스서 개최",
-   "summary_ko": "미국 최대 헬스케어 혁신 행사 HLTH USA가 라스베이거스에서 열린다. 빅테크, 보험사, 병원, 디지털헬스 스타트업, 투자자가 모여 헬스케어 AI와 디지털 전환을 논의하며, 오라클·로슈 등 대기업이 별도 세션을 운영한다. 올해는 예년과 달리 10월이 아닌 11월에 개최된다.",
-   "source": "HLTH",
-   "url": "https://hlth.com/",
-   "collected_at": "2026-10-27T14:50:00+09:00",
-   "id": "ev-US-2026-11-15-1"
   }
  ]
 }
