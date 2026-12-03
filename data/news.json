@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-01T21:42:42Z",
- "briefing_date": "2026-12-02",
- "briefing_ko": "브라질 MV가 1~9월 매출 6.4억 헤알을 기록하며 2027년 10억 헤알 목표를 밝혔고, 독일은 화상진료 환자 인증 가산수수료를 2028년까지 연장했다. 한국 식약처는 약물-디지털치료제 병용 허가에 실사용데이터(RWE) 검토를 도입하고, 프랑스 보르도대병원은 사이버공격으로 환자기록 일부가 유출됐다. 다가오는 행사: MTAA 메드테크 콘퍼런스 2027(시드니, 3월 2~3일).",
+ "updatedAt": "2026-12-03T21:42:09Z",
+ "briefing_date": "2026-12-04",
+ "briefing_ko": "호주 연방정부가 MRFF를 통해 AI·가상진료 등에 2.25억 달러를 지원하고 빅토리아주 병원들이 공유 EMR로 Epic을 선정하는 등 호주의 디지털 인프라 투자가 두드러졌다. 한국에서는 루닛·MS의 병원 맞춤형 AI 판독문 초안 공개와 함께 의료AI 수가 논의가 업계 쟁점으로 떠올랐다.\n다가오는 행사: 디지털 헬스 서밋 2027(2027-02-23~24, 미국 내슈빌).",
  "items": [
   {
    "country": "AU",
@@ -30,6 +30,20 @@
    "url": "https://igpp.org.uk/event/AI_in_Healthcare_Conference_2027",
    "collected_at": "2026-11-30T06:41:51+09:00",
    "id": "ev-GB-2027-02-23-1"
+  },
+  {
+   "country": "US",
+   "category": "event",
+   "importance": "low",
+   "date": "2027-02-23",
+   "date_end": "2027-02-24",
+   "city_ko": "내슈빌",
+   "title_ko": "美 디지털헬스 서밋 2027, 내슈빌 개최",
+   "summary_ko": "LearnTelehealth가 주최하는 원격의료·디지털헬스 전문가 포럼이 테네시주 내슈빌 셰러턴 뮤직시티 호텔에서 열린다. 원격의료 기술 확산을 주제로 한다.",
+   "source": "LearnTelehealth",
+   "url": "https://learntelehealth.org/dhs27/",
+   "collected_at": "2026-12-04T06:42:09+09:00",
+   "id": "ev-US-2027-02-23-1"
   },
   {
    "country": "CA",
@@ -312,6 +326,66 @@
    "id": "ev-GB-2026-12-07-1"
   },
   {
+   "country": "US",
+   "category": "investment",
+   "importance": "low",
+   "date": "2026-12-03",
+   "title_ko": "美 Roger Healthcare, 재택간호 AI 기록 시리즈A 3천만달러",
+   "summary_ko": "재택의료 간호 방문을 녹음해 임상 기록을 자동 작성하는 Roger Healthcare가 M13 주도로 시리즈A 3천만달러를 유치했다. 회사는 기록 시간이 약 2시간에서 15분으로 줄었다고 밝혔다(회사 주장).",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/roger-healthcare-raises-30m-series-a-for-home-visit-ai-scribe",
+   "collected_at": "2026-12-04T06:42:09+09:00",
+   "id": "US-2026-12-03-1"
+  },
+  {
+   "country": "GB",
+   "category": "investment",
+   "importance": "low",
+   "date": "2026-12-03",
+   "title_ko": "英 Assuric, 헬스테크 규제준수 AI로 200만파운드 시드",
+   "summary_ko": "런던 기반 Assuric이 Eka Ventures 주도로 200만 파운드 시드 투자를 유치했다. NHS 임상안전책임자와 전 팔란티어 엔지니어가 2024년 창업했으며 120곳 넘는 헬스테크 기업이 쓰는 AI 규제준수 플랫폼이다. 자금은 엔지니어링·임상안전 인력 확충과 EU·미국 진출에 쓴다.",
+   "source": "BusinessCloud",
+   "url": "https://businesscloud.co.uk/news/nhs-doctor-and-ex-palantir-engineer-raise-2m-for-assuric/",
+   "collected_at": "2026-12-04T06:42:09+09:00",
+   "id": "GB-2026-12-03-1"
+  },
+  {
+   "country": "AU",
+   "category": "company",
+   "importance": "medium",
+   "date": "2026-12-03",
+   "title_ko": "豪 빅토리아 병원들, 공유 EMR로 Epic 선정",
+   "summary_ko": "그램피언스 헬스와 세인트빈센트 멜버른병원이 주 최초의 공유 전자의무기록 플랫폼으로 Epic을 선정했다. 2027년 3월 구축을 시작해 2028년 9월 가동을 목표로 한다.",
+   "source": "Pulse+IT",
+   "url": "https://www.pulseit.news/australian-digital-health/grampians-st-vincents-select-epic-for-shared-emr/",
+   "collected_at": "2026-12-04T06:42:09+09:00",
+   "id": "AU-2026-12-03-1"
+  },
+  {
+   "country": "KR",
+   "category": "company",
+   "importance": "medium",
+   "date": "2026-12-03",
+   "title_ko": "루닛·MS, 병원 맞춤형 AI 판독문 초안 공개",
+   "summary_ko": "루닛과 마이크로소프트가 RSNA 2026에서 흉부 X선 판독문 초안을 작성해 Dragon Copilot으로 전달하는 Lunit FMS를 선보였다. 병원 데이터로 미세조정할 수 있으며 MS 마켓플레이스로 제공된다.",
+   "source": "Korea Biomedical Review",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34072",
+   "collected_at": "2026-12-04T06:42:09+09:00",
+   "id": "KR-2026-12-03-1"
+  },
+  {
+   "country": "KR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-03",
+   "title_ko": "의료AI업계 \"낮은 수가 땐 산업 존립 위협\"",
+   "summary_ko": "의료기기산업협회와 루닛·뷰노 등 61개사가 정부의 첫 의료AI 건강보험 수가 체계에 대해 임상적 가치와 비용을 반영해야 한다고 촉구했다. 현행 잠정 수가는 해당 시술의 1~3% 수준이라는 주장이다.",
+   "source": "Korea Biomedical Review",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34069",
+   "collected_at": "2026-12-04T06:42:09+09:00",
+   "id": "KR-2026-12-03-2"
+  },
+  {
    "country": "SG",
    "category": "event",
    "importance": "low",
@@ -324,6 +398,18 @@
    "url": "https://www.eventbrite.com/e/1988890362614/",
    "collected_at": "2026-10-27T14:50:00+09:00",
    "id": "ev-SG-2026-12-02-1"
+  },
+  {
+   "country": "AU",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-02",
+   "title_ko": "豪 정부, AI·가상진료 등 MRFF 2.25억 달러 지원",
+   "summary_ko": "호주 정부가 의학연구미래기금(MRFF)에서 82개 과제에 약 2억2500만 달러를 지원한다고 발표했다. AI, 디지털 트윈, 가상진료, 원격모니터링, 임상의사결정지원 등이 포함된다.",
+   "source": "Pulse+IT",
+   "url": "https://www.pulseit.news/australian-digital-health/ai-virtual-care-and-data-in-225m-mrff-round/",
+   "collected_at": "2026-12-04T06:42:09+09:00",
+   "id": "AU-2026-12-02-1"
   },
   {
    "country": "BR",
@@ -876,108 +962,6 @@
    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=33759",
    "collected_at": "2026-11-09T06:43:19+09:00",
    "id": "ev-KR-2026-11-21-1"
-  },
-  {
-   "country": "US",
-   "category": "policy",
-   "importance": "high",
-   "date": "2026-11-20",
-   "title_ko": "美 CMS, 임상 AI '슈퍼인텔리전스' 로드맵 공개",
-   "summary_ko": "CMS가 임상 AI 활용 확대를 위한 로드맵을 11월 13일 발표했다. 저위험 웰니스·CDS 도구의 신속 시장 진입, 위험·역량 기반 사전평가, ACCESS 모델 확대 등 규제·지급 방안을 담았다. AMA 11월 20일자 주간 업데이트가 내용을 정리했다.",
-   "source": "AMA",
-   "url": "https://www.ama-assn.org/health-care-advocacy/advocacy-update/nov-20-2026-national-advocacy-update",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "US-2026-11-20-1"
-  },
-  {
-   "country": "GB",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-11-20",
-   "title_ko": "英 첼시·웨스트민스터병원, AI 아바타로 폐암 환자 안내",
-   "summary_ko": "첼시·웨스트민스터 병원이 폐암 의심 환자에게 검사와 진료 일정을 설명하는 AI 디지털 아바타 플랫폼을 도입했다. 10개 언어의 문서 자료와 AI 질의응답도 제공하며, 의심 암 경로 전반으로 확대 중이고 다른 암 경로로의 확장도 검토한다.",
-   "source": "HTN",
-   "url": "https://htn.co.uk/2026/11/20/ai-powered-digital-avatars-help-support-lung-cancer-patients-at-chelsea-and-westminster-hospital/",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "GB-2026-11-20-1"
-  },
-  {
-   "country": "KR",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-11-19",
-   "title_ko": "보건산업진흥원, '2026 디지털헬스 계획' 공개",
-   "summary_ko": "한국보건산업진흥원이 18일 서울에서 '디지털 헬스 데이'를 열고 1년간의 디지털헬스·의료AI 사업 성과와 내년 계획을 공유했다. 의료AI를 실증 단계에서 실제 의료 현장 적용·효과 검증 단계로 확대하는 연구개발 투자와 지원 방향을 제시했다.",
-   "source": "뉴스핌",
-   "url": "https://m.news.nate.com/view/20261119n34124",
-   "collected_at": "2026-11-20T06:42:37+09:00",
-   "id": "KR-2026-11-19-1"
-  },
-  {
-   "country": "KR",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-11-19",
-   "title_ko": "통신 3사, AI 헬스케어 시장 공략 본격화",
-   "summary_ko": "SK텔레콤은 의료AI 플랫폼 기업과 AI 에이전트 서비스를 준비하고, KT는 서울대병원과 소아환자용 AI 로봇을 실증 중이다. LG유플러스는 병원에 AI 상담센터를 도입했다. 시니어 돌봄 확장에는 안전·개인정보 검증과 도입 비용이 과제로 지적됐다.",
-   "source": "미디어펜",
-   "url": "https://www.mediapen.com/news/view/1138600",
-   "collected_at": "2026-11-20T06:42:37+09:00",
-   "id": "KR-2026-11-19-2"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-11-19",
-   "title_ko": "美 배너헬스, 레이어헬스 전략 투자·AI 레지스트리 제휴",
-   "summary_ko": "병원 33곳을 운영하는 배너헬스가 임상 AI 기업 레이어헬스에 전략 투자하고 다년간 레지스트리 업무 제휴를 맺었다. 외주 레지스트리 업무를 AI 기반 자체 프로그램으로 전환하며 투자액은 공개되지 않았다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/11/19/banner-health-strategic-investment-layer-health-enterprise-clinical-registries/",
-   "collected_at": "2026-11-23T06:43:14+09:00",
-   "id": "US-2026-11-19-1"
-  },
-  {
-   "country": "JP",
-   "category": "event",
-   "importance": "medium",
-   "date": "2026-11-18",
-   "date_end": "2026-11-20",
-   "city_ko": "도쿄",
-   "title_ko": "HOSPEX Japan 2026, 도쿄 빅사이트 개최",
-   "summary_ko": "일본능률협회가 주최하는 제48회 HOSPEX Japan이 도쿄 빅사이트에서 열린다. 의료·복지시설용 설비·기기와 의료 DX 솔루션을 다루는 일본 대표 병원 산업 전시회로, '스마트라이프+서밋 2026'이 동시 개최된다.",
-   "source": "일본능률협회(JMA)",
-   "url": "https://dime.jp/company_news/detail/?pr=2664338",
-   "collected_at": "2026-10-27T14:50:00+09:00",
-   "id": "ev-JP-2026-11-18-1"
-  },
-  {
-   "country": "DE",
-   "category": "event",
-   "importance": "high",
-   "date": "2026-11-16",
-   "date_end": "2026-11-19",
-   "city_ko": "뒤셀도르프",
-   "title_ko": "MEDICA 2026, 뒤셀도르프서 개막",
-   "summary_ko": "세계 최대 의료기기·헬스케어 전시회 MEDICA가 메쎄 뒤셀도르프에서 열리며 부품 전시회 COMPAMED와 함께 개최된다. 올해는 17홀을 '디지털 헬스 허브'로 운영하고 AI 진단·영상, 스마트 병원, 원격 모니터링을 핵심 주제로 다루며, 신설 메인 스테이지와 웨어러블 콘퍼런스(WT Conference Europe)도 운영한다. 한국 기업 약 250개사의 참가가 예상된다.",
-   "source": "Messe Düsseldorf",
-   "url": "https://www.medica-tradefair.com/",
-   "collected_at": "2026-10-27T14:50:00+09:00",
-   "id": "ev-DE-2026-11-16-1"
-  },
-  {
-   "country": "DE",
-   "category": "event",
-   "importance": "medium",
-   "date": "2026-11-16",
-   "date_end": "2026-11-19",
-   "city_ko": "뒤셀도르프",
-   "title_ko": "獨 COMPAMED 2026, 뒤셀도르프서 MEDICA와 동시 개최",
-   "summary_ko": "의료기기 부품·제조 분야 국제 전시회 COMPAMED 2026이 11월 16~19일 독일 뒤셀도르프 메세에서 열린다. MEDICA와 같은 기간 진행된다.",
-   "source": "COMPAMED",
-   "url": "https://www.compamed-tradefair.com/",
-   "collected_at": "2026-10-27T18:20:10+09:00",
-   "id": "ev-DE-2026-11-16-2"
   }
  ]
 }
