@@ -1,8 +1,22 @@
 {
- "updatedAt": "2026-12-10T21:42:20Z",
- "briefing_date": "2026-12-11",
- "briefing_ko": "이번 주 가장 큰 흐름은 AI 에이전트의 의료 접점 확대다. 미국에서는 Zocdoc·Labcorp이 ChatGPT 안에서 진료 예약과 검사 결과 조회를 지원하기 시작했고, 신약개발 AI 에이전트 Valkai가 2.5억 달러를 유치했다. 호주 Harrison.ai의 FDA 혁신기기 지정, 이스라엘 Opmed의 3천만 달러 투자도 눈에 띈다.\n다가오는 큰 행사: 새로 확인된 90일 내 행사는 없음(다음 대형 행사는 3월 ViVE·KIMES 등).",
+ "updatedAt": "2026-12-13T21:42:23Z",
+ "briefing_date": "2026-12-14",
+ "briefing_ko": "美 FDA가 GLP-1 원격의료 업체에 경고장을 추가로 보내며 비대면 처방 단속을 이어가고 있고, 한국 식약처는 의료기기 광고에서 AI 가짜 전문가 연출을 금지하는 규칙을 시행했다. 브라질 헬스테크 Caren은 영국 혁신 프로그램에 선정됐다. 유럽의회의 MDR 개정 본회의 표결(12월 16일 전후)이 곧 예정돼 있다.\n다가오는 큰 행사: ViVE 2027(3월 14~17일, 美 내슈빌).",
  "items": [
+  {
+   "country": "US",
+   "category": "event",
+   "importance": "medium",
+   "date": "2027-03-14",
+   "date_end": "2027-03-17",
+   "city_ko": "내슈빌",
+   "title_ko": "美 ViVE 2027, 내슈빌서 개최",
+   "summary_ko": "HLTH와 CHIME이 공동 주최하는 디지털헬스 행사. 의료시스템·보험사 리더와 혁신 기업, 투자자가 모여 헬스케어 기술 사업을 논의한다. 2027년 3월 14~17일 열린다.",
+   "source": "HLTH",
+   "url": "https://hlth.com/events/vive",
+   "collected_at": "2026-12-14T06:42:23+09:00",
+   "id": "ev-US-2027-03-14-1"
+  },
   {
    "country": "AU",
    "category": "event",
@@ -313,6 +327,30 @@
   },
   {
    "country": "US",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-11",
+   "title_ko": "美 FDA, GLP-1 원격의료업체에 경고장 추가 발송",
+   "summary_ko": "FDA가 승인 없이 세마글루타이드·티르제파타이드를 판매한 원격의료 업체에 경고장을 추가로 보냈다. 12월 9일 관보에서는 패혈증 예측 소프트웨어 등을 2등급 기기로 분류했다.",
+   "source": "RAPS",
+   "url": "https://www.raps.org/resource/this-week-at-fda-dems-target-rfk-in-new-congress-fda-targets-glp-1-telehealth-firms-and-cdrh-has-renamed-ai.html",
+   "collected_at": "2026-12-14T06:42:23+09:00",
+   "id": "US-2026-12-11-1"
+  },
+  {
+   "country": "BR",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-11",
+   "title_ko": "伯 헬스테크 Caren, 英 디지털헬스 프로그램 선정",
+   "summary_ko": "AI와 게이미피케이션으로 임상 데이터를 실행 가능한 행동으로 바꾸는 브라질 Caren이 영국 DigitalHealth.London Pathfinder 1기에 선정됐다. 20개 기업이 2026년 12월부터 2027년 2월까지 참여한다.",
+   "source": "Saúde Digital News",
+   "url": "https://saudedigitalnews.com.br/11/12/2026/healthtech-brasileira-e-selecionada-para-programa-de-inovacao-do-reino-unido/",
+   "collected_at": "2026-12-14T06:42:23+09:00",
+   "id": "BR-2026-12-11-1"
+  },
+  {
+   "country": "US",
    "category": "company",
    "importance": "medium",
    "date": "2026-12-10",
@@ -382,6 +420,18 @@
    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34164",
    "collected_at": "2026-12-11T06:42:20+09:00",
    "id": "KR-2026-12-10-1"
+  },
+  {
+   "country": "KR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-10",
+   "title_ko": "식약처, 의료기기 AI 가짜 전문가 광고 금지 시행",
+   "summary_ko": "식약처가 의료기기법 시행규칙 개정을 10일부터 시행했다. AI로 만든 가상의 의사·약사가 제품을 보증·추천하는 오인 광고를 금지하고, 위반 시 판매정지 15일부터 최대 6개월까지 단계적으로 처분한다. 긴급도입 의료기기 공급 절차와 등급 사전검토 대상 확대도 포함됐다.",
+   "source": "머니투데이(supple.kr)",
+   "url": "https://supple.kr/news/cmxgw3tm1xpalffe8kbq2rwb8",
+   "collected_at": "2026-12-14T06:42:23+09:00",
+   "id": "KR-2026-12-10-2"
   },
   {
    "country": "US",
@@ -944,30 +994,6 @@
    "url": "https://digitalhealthkorea.or.kr/",
    "collected_at": "2026-10-27T14:50:00+09:00",
    "id": "ev-KR-2026-11-30-1"
-  },
-  {
-   "country": "AU",
-   "category": "company",
-   "importance": "medium",
-   "date": "2026-11-30",
-   "title_ko": "豪 해리슨AI, X선·CT 통합 영상 AI 모델 공개",
-   "summary_ko": "해리슨닷AI가 2D X선과 3D CT 판독 보고서를 하나의 모델로 작성하는 Harrison.Rad 2 연구 프리뷰를 공개했다. 에이전트형 AI 받아쓰기·보고 시스템 FrontierOS도 함께 내놓았다.",
-   "source": "Pulse+IT",
-   "url": "https://www.pulseit.news/australian-digital-health/harrison-ai-launches-unified-x-ray-and-ct-model/",
-   "collected_at": "2026-12-02T06:42:42+09:00",
-   "id": "AU-2026-11-30-1"
-  },
-  {
-   "country": "AU",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-11-30",
-   "title_ko": "豪 핫독, AI 문서 어시스턴트 출시",
-   "summary_ko": "핫독이 베스트프랙티스 사용 의원을 위한 AI 문서 어시스턴트를 출시했다. 의뢰서·검사결과·전문의 서신 등 수신 문서를 읽고 핵심 정보를 추출해 환자와 매칭하고 분류를 제안한다.",
-   "source": "Pulse+IT",
-   "url": "https://www.pulseit.news/australian-digital-health/hotdoc-launches-ai-powered-doc-assistant/",
-   "collected_at": "2026-12-02T06:42:42+09:00",
-   "id": "AU-2026-11-30-2"
   },
   {
    "country": "US",
