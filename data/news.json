@@ -1,8 +1,22 @@
 {
- "updatedAt": "2026-12-15T21:41:39Z",
- "briefing_date": "2026-12-16",
- "briefing_ko": "이번 발행에서는 브라질 보건단체 30곳이 AI 법안 표결 전 충분한 검토 시간을 요구했고, 호주에서는 My Health Record 연결 시스템의 90%가 보안기준을 충족하지 못한다는 지적과 AI 거버넌스 논의가 이어졌다. 한국에서는 의료AI·원격관리 관련주가 동반 상승했다. 다가오는 행사: 스위스 health.tech 글로벌 서밋(2027-03-02~04, 바젤).",
+ "updatedAt": "2026-12-17T21:42:30Z",
+ "briefing_date": "2026-12-18",
+ "briefing_ko": "한국은 12월 25일 비대면진료 본사업 전환을 앞두고 세부 기준을 둘러싼 막판 조율이 이어지고 있다. 영국 MHRA는 AI 의료기기 사전 변경관리계획 초안을 공개했고, 프랑스는 국민 대상 AI 의료 어시스턴트를 추진하며, 캐나다 의사협회는 1000만 달러 규모 의료 AI 평가랩을 출범시켰다.\n다가오는 행사: KIMES 2027(3월 18~21일, 서울 코엑스).",
  "items": [
+  {
+   "country": "KR",
+   "category": "event",
+   "importance": "medium",
+   "date": "2027-03-18",
+   "date_end": "2027-03-21",
+   "city_ko": "서울",
+   "title_ko": "韓 KIMES 2027, 코엑스서 개최",
+   "summary_ko": "제42회 국제 의료기기 및 병원설비 전시회(KIMES)가 3월 18~21일 서울 코엑스 전관에서 열린다. 의료기기와 병원 설비, 디지털·AI 의료 솔루션이 한자리에 모인다.",
+   "source": "COEX",
+   "url": "https://www.coex.co.kr/exhibitions/제42회-국제-의료기기-및-병원설비-전시회/",
+   "collected_at": "2026-12-18T06:42:30+09:00",
+   "id": "ev-KR-2027-03-18-1"
+  },
   {
    "country": "GB",
    "category": "event",
@@ -340,6 +354,30 @@
    "id": "ev-US-2027-01-06-2"
   },
   {
+   "country": "BR",
+   "category": "policy",
+   "importance": "low",
+   "date": "2026-12-17",
+   "title_ko": "브라질 보건부, 인체 대상 연구 국가 플랫폼 개발",
+   "summary_ko": "브라질 보건부가 임상연구법의 거버넌스 모델을 운영할 신규 인체연구 국가 플랫폼을 개발 중이며, 점차 Plataforma Brasil을 대체한다. 연구 제출·심사·모니터링을 간소화하며, 신규 임상시험 순위는 18위에서 12위로 올랐다.",
+   "source": "Saúde Digital News",
+   "url": "https://saudedigitalnews.com.br/17/12/2026/desenvolvida-pelo-ministerio-da-saude-nova-plataforma-nacional-de-pesquisa-com-seres-humanos-promete-organizar-melhor-o-caminho-dos-estudos-no-pais/",
+   "collected_at": "2026-12-18T06:42:30+09:00",
+   "id": "BR-2026-12-17-1"
+  },
+  {
+   "country": "BR",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-17",
+   "title_ko": "브라질 오민트 사우지, AI 기반 기업 건강관리 허브 출시",
+   "summary_ko": "오민트 사우지가 AI·데이터 분석으로 기업의 건강 리스크를 예측하고 복리후생을 관리하는 'Omint Hub'를 내놨다. 디지털 검진, 비대면 진료, 웨어러블 연동 등 7개 서비스를 1차 진료 중심으로 묶었다.",
+   "source": "Saúde Digital News",
+   "url": "https://saudedigitalnews.com.br/17/12/2026/omint-saude-lanca-ecossistema-digital-para-apoiar-decisoes-empresariais-com-inteligencia-de-dados-e-gestao-integrada-da-saude/",
+   "collected_at": "2026-12-18T06:42:30+09:00",
+   "id": "BR-2026-12-17-2"
+  },
+  {
    "country": "DE",
    "category": "event",
    "importance": "low",
@@ -390,6 +428,42 @@
    "id": "KR-2026-12-15-1"
   },
   {
+   "country": "FR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-15",
+   "title_ko": "佛 정부, 국민 대상 AI 의료 어시스턴트 추진",
+   "summary_ko": "프랑스 건강보험공단(Cnam)과 보건부가 내년 중 진단 없이 정보·예방·진료 안내를 제공하는 AI 건강 어시스턴트 출시를 준비한다. 보건장관에 제출된 보고서는 최초 18개월 비용을 750만~1500만 유로로 추산했고, 공유의료기록(DMP) 연동은 2028년부터 동의 기반으로 계획됐다.",
+   "source": "Acteurs Publics",
+   "url": "https://acteurspublics.fr/articles/letat-prepare-un-assistant-ia-medical-souverain-connecte-au-dossier-medical-partage/",
+   "collected_at": "2026-12-18T06:42:30+09:00",
+   "id": "FR-2026-12-15-1"
+  },
+  {
+   "country": "KR",
+   "category": "policy",
+   "importance": "high",
+   "date": "2026-12-15",
+   "title_ko": "비대면진료 본사업 D-10, 세부기준 막판 진통",
+   "summary_ko": "개정 의료법에 따른 비대면진료 본사업이 12월 24일 시작되지만 6개월 내 대면진료 요건, 초진 제한, 처방·약 배송 기준을 둘러싼 논란이 이어진다. 플랫폼·환자단체는 완화를, 의약계는 안전장치 유지를 요구한다. 복지부는 신중한 입장이다.",
+   "source": "MTN 머니투데이방송",
+   "url": "https://news.mtn.co.kr/article/2026121417120956268",
+   "collected_at": "2026-12-18T06:42:30+09:00",
+   "id": "KR-2026-12-15-2"
+  },
+  {
+   "country": "KR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-15",
+   "title_ko": "비대면진료 최종안에 쏠린 보건의료계 시선",
+   "summary_ko": "복지부 예고안은 대상·처방일수·진료 비율·의약품 범위를 엄격히 제한한다. 중기부 장관이 규제개혁 회의에서 최소 기준 후 보완을 주장해 최종안 수정 기대가 커졌다. 의약단체는 안전장치 유지를 요구한다.",
+   "source": "데일리팜",
+   "url": "https://m.dailypharm.com/user/news/345719",
+   "collected_at": "2026-12-18T06:42:30+09:00",
+   "id": "KR-2026-12-15-3"
+  },
+  {
    "country": "BR",
    "category": "policy",
    "importance": "medium",
@@ -438,6 +512,18 @@
    "id": "AU-2026-12-14-2"
   },
   {
+   "country": "CA",
+   "category": "company",
+   "importance": "medium",
+   "date": "2026-12-14",
+   "title_ko": "加 의사협회, 1000만 달러 규모 의료 AI 평가랩 출범",
+   "summary_ko": "캐나다의사협회(CMA) 재단이 1000만 캐나다달러를 투입해 보건 AI 평가랩을 연다. 온타리오 우먼스칼리지병원에서 시작해 BC주·퀘벡주로 확대하며, 해외 개발 AI 도구의 성능 데이터 공백을 메우는 것이 목표다.",
+   "source": "The Logic",
+   "url": "https://thelogic.co/briefing/canadian-medical-association-launches-10m-lab-to-evaluate-ai-tools/",
+   "collected_at": "2026-12-18T06:42:30+09:00",
+   "id": "CA-2026-12-14-1"
+  },
+  {
    "country": "US",
    "category": "event",
    "importance": "medium",
@@ -474,6 +560,18 @@
    "url": "https://saudedigitalnews.com.br/11/12/2026/healthtech-brasileira-e-selecionada-para-programa-de-inovacao-do-reino-unido/",
    "collected_at": "2026-12-14T06:42:23+09:00",
    "id": "BR-2026-12-11-1"
+  },
+  {
+   "country": "GB",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-11",
+   "title_ko": "英 MHRA, AI 의료기기 사전 변경관리계획 초안 공개",
+   "summary_ko": "영국 MHRA가 AI·소프트웨어 의료기기 제조사가 인증기관과 사전에 변경 범위를 합의해 업데이트마다 재승인을 받지 않도록 하는 변경관리계획(PCCP) 초안을 공개했다. 정부가 수용한 AI 규제 국가위원회 권고 44건 중 처음 이행된 사례이며 의견 수렴은 2027년 2월 12일까지다.",
+   "source": "GOV.UK (MHRA)",
+   "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+   "collected_at": "2026-12-18T06:42:30+09:00",
+   "id": "GB-2026-12-11-1"
   },
   {
    "country": "US",
@@ -708,6 +806,18 @@
    "id": "IL-2026-12-08-1"
   },
   {
+   "country": "JP",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-08",
+   "title_ko": "日 Medii·NEC, 전자카르테 연동 의사용 AI 검색 제공",
+   "summary_ko": "Medii와 NEC가 의사용 AI 검색 서비스 Medii Q를 NEC의 MegaOak Cloud Gateway와 연동해 전자카르테 단말에서 바로 검색할 수 있게 했다. 설정 변경만으로 추가 장비는 필요 없다. 환자 기록은 자동 공유되지 않으며 입력된 개인정보는 제거된다.",
+   "source": "DXマガジン",
+   "url": "https://dxmagazine.jp/news/2667ko9897896/",
+   "collected_at": "2026-12-18T06:42:30+09:00",
+   "id": "JP-2026-12-08-1"
+  },
+  {
    "country": "GB",
    "category": "event",
    "importance": "medium",
@@ -744,214 +854,6 @@
    "url": "https://www.aerzteblatt.de/themen/digitalisierung/digitalisierung-zur-entlastung-in-der-pflege-nutzen-fab41c57-e44f-40ec-9975-74c2baac2ee4",
    "collected_at": "2026-12-11T06:42:20+09:00",
    "id": "DE-2026-12-07-1"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "medium",
-   "date": "2026-12-04",
-   "title_ko": "美 파브릭, 가상 1차진료 플러스케어 인수",
-   "summary_ko": "AI 기반 진료 제공 기업 파브릭이 전미 가상 1차진료 업체 플러스케어를 인수했다. 플러스케어는 독자 브랜드로 운영되며 거래 조건은 공개되지 않았다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/12/04/fabric-acquires-plushcare-longitudinal-virtual-primary-care-ai/",
-   "collected_at": "2026-12-07T06:42:43+09:00",
-   "id": "US-2026-12-04-1"
-  },
-  {
-   "country": "US",
-   "category": "company",
-   "importance": "medium",
-   "date": "2026-12-04",
-   "title_ko": "美 오픈에비던스, 전 병원에 기업용 AI·EHR 연동 제공",
-   "summary_ko": "임상 AI 플랫폼 오픈에비던스가 인증 EHR과 연동되는 '엔터프라이즈' 버전을 미국 모든 의료기관에 무료 제공한다고 발표했다. 이미 500곳 이상 의료기관과 협력 중이다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/12/04/openevidence-expands-enterprise-deployment-ehr-integration-us-health-systems/",
-   "collected_at": "2026-12-07T06:42:43+09:00",
-   "id": "US-2026-12-04-2"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-12-04",
-   "title_ko": "美 레기언헬스, AI 정신과 시리즈A 1700만 달러",
-   "summary_ko": "AI 중심 가상 정신과 업체 레기언헬스가 나바벤처스 주도로 1700만 달러를 유치했다. 누적 투자는 2300만 달러를 넘으며 자체 플랫폼 노스스타를 구축 중이다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/12/04/legion-health-raises-17m-series-a-nava-ventures-northstar-psychiatric-care/",
-   "collected_at": "2026-12-07T06:42:43+09:00",
-   "id": "US-2026-12-04-3"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-12-04",
-   "title_ko": "플로헬스, 엘렉트라헬스 인수하며 원격진료 진출",
-   "summary_ko": "여성건강 앱 플로헬스가 중년기 여성 가상진료 업체 엘렉트라헬스를 인수하고 '플로 클리닉'으로 원격진료에 진출한다. 폐경 전후 진료로 시작해 2027년 초 미국 일부 주에서 본격 출시한다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/12/04/flo-health-acquires-elektra-health-expands-into-telemedicine-flo-clinic/",
-   "collected_at": "2026-12-07T06:42:43+09:00",
-   "id": "US-2026-12-04-4"
-  },
-  {
-   "country": "BR",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-12-04",
-   "title_ko": "伯, 덴마크와 보건 데이터·AI 협력 3단계 추진",
-   "summary_ko": "덴마크식 데이터 통합과 AI 활용 모델이 브라질 SUS의 상호운용성 과제에 시사점을 준다는 보도다. 2016년 시작된 양국 협력은 2025~2028년 3단계로 의료영상 AI와 규제를 다룬다.",
-   "source": "Saúde Digital News",
-   "url": "https://saudedigitalnews.com.br/04/12/2026/dinamarca-aposta-na-integracao-de-dados-e-ia-para-transformar-a-saude-e-inspirar-o-brasil/",
-   "collected_at": "2026-12-07T06:42:43+09:00",
-   "id": "BR-2026-12-04-1"
-  },
-  {
-   "country": "FR",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-12-04",
-   "title_ko": "佛 HAS·CNIL, 의료 AI 활용 공동 가이드 발간",
-   "summary_ko": "프랑스 보건당국(HAS)과 개인정보위(CNIL)가 11월 18일 채택한 99쪽 분량의 의료 AI 모범사례 가이드를 공개했다. 신규 의무를 만들지 않고 기존 규정을 명확히 했으며, AI를 써도 의료인이 최종 책임을 지고 위험에 비례한 사람의 감독이 필요하다고 밝혔다. 대부분 상황에서는 별도 동의 대신 명확한 환자 고지로 충분하다고 봤다.",
-   "source": "Egora",
-   "url": "https://www.egora.fr/actus-pro/sante-numerique/ia-en-sante-la-has-et-la-cnil-publient-un-guide-de-bonnes-pratiques-ce",
-   "collected_at": "2026-12-07T06:42:43+09:00",
-   "id": "FR-2026-12-04-1"
-  },
-  {
-   "country": "GB",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-12-04",
-   "title_ko": "英 킹스칼리지병원, 2031 디지털 전략 발표",
-   "summary_ko": "킹스칼리지병원 트러스트가 데이터·AI로 진료를 빠르고 안전하게 만드는 2031년까지의 디지털 전략을 공개했다. 환자 포털 등록률을 53%에서 80%로 높이고 앰비언트 음성기술 도입과 원격모니터링 확대를 추진한다.",
-   "source": "HTN",
-   "url": "https://htn.co.uk/2026/12/04/kings-college-hospital-publishes-five-year-digital-strategy/",
-   "collected_at": "2026-12-07T06:42:43+09:00",
-   "id": "GB-2026-12-04-1"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "high",
-   "date": "2026-12-04",
-   "title_ko": "美 안티도트헬스, 2억달러 유치…기업가치 12억달러",
-   "summary_ko": "가상 1차진료와 건강보험을 결합한 미국 헬스테크 안티도트헬스가 플린트캐피털 주도로 2억달러를 유치했다. 기업가치는 12억달러로 평가됐다. 조달 자금은 오하이오·애리조나 사업 확대와 텍사스·조지아 진출에 쓸 계획이다.",
-   "source": "Webrazzi",
-   "url": "https://webrazzi.com/2026/12/04/antidote-health-12-milyar-dolar-degerleme-uzerinden-200-milyon-dolar-yatirim-aldi",
-   "collected_at": "2026-12-09T06:42:12+09:00",
-   "id": "US-2026-12-04-5"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-12-03",
-   "title_ko": "美 Roger Healthcare, 재택간호 AI 기록 시리즈A 3천만달러",
-   "summary_ko": "재택의료 간호 방문을 녹음해 임상 기록을 자동 작성하는 Roger Healthcare가 M13 주도로 시리즈A 3천만달러를 유치했다. 회사는 기록 시간이 약 2시간에서 15분으로 줄었다고 밝혔다(회사 주장).",
-   "source": "AI Weekly",
-   "url": "https://aiweekly.co/alerts/roger-healthcare-raises-30m-series-a-for-home-visit-ai-scribe",
-   "collected_at": "2026-12-04T06:42:09+09:00",
-   "id": "US-2026-12-03-1"
-  },
-  {
-   "country": "GB",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-12-03",
-   "title_ko": "英 Assuric, 헬스테크 규제준수 AI로 200만파운드 시드",
-   "summary_ko": "런던 기반 Assuric이 Eka Ventures 주도로 200만 파운드 시드 투자를 유치했다. NHS 임상안전책임자와 전 팔란티어 엔지니어가 2024년 창업했으며 120곳 넘는 헬스테크 기업이 쓰는 AI 규제준수 플랫폼이다. 자금은 엔지니어링·임상안전 인력 확충과 EU·미국 진출에 쓴다.",
-   "source": "BusinessCloud",
-   "url": "https://businesscloud.co.uk/news/nhs-doctor-and-ex-palantir-engineer-raise-2m-for-assuric/",
-   "collected_at": "2026-12-04T06:42:09+09:00",
-   "id": "GB-2026-12-03-1"
-  },
-  {
-   "country": "AU",
-   "category": "company",
-   "importance": "medium",
-   "date": "2026-12-03",
-   "title_ko": "豪 빅토리아 병원들, 공유 EMR로 Epic 선정",
-   "summary_ko": "그램피언스 헬스와 세인트빈센트 멜버른병원이 주 최초의 공유 전자의무기록 플랫폼으로 Epic을 선정했다. 2027년 3월 구축을 시작해 2028년 9월 가동을 목표로 한다.",
-   "source": "Pulse+IT",
-   "url": "https://www.pulseit.news/australian-digital-health/grampians-st-vincents-select-epic-for-shared-emr/",
-   "collected_at": "2026-12-04T06:42:09+09:00",
-   "id": "AU-2026-12-03-1"
-  },
-  {
-   "country": "KR",
-   "category": "company",
-   "importance": "medium",
-   "date": "2026-12-03",
-   "title_ko": "루닛·MS, 병원 맞춤형 AI 판독문 초안 공개",
-   "summary_ko": "루닛과 마이크로소프트가 RSNA 2026에서 흉부 X선 판독문 초안을 작성해 Dragon Copilot으로 전달하는 Lunit FMS를 선보였다. 병원 데이터로 미세조정할 수 있으며 MS 마켓플레이스로 제공된다.",
-   "source": "Korea Biomedical Review",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34072",
-   "collected_at": "2026-12-04T06:42:09+09:00",
-   "id": "KR-2026-12-03-1"
-  },
-  {
-   "country": "KR",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-12-03",
-   "title_ko": "의료AI업계 \"낮은 수가 땐 산업 존립 위협\"",
-   "summary_ko": "의료기기산업협회와 루닛·뷰노 등 61개사가 정부의 첫 의료AI 건강보험 수가 체계에 대해 임상적 가치와 비용을 반영해야 한다고 촉구했다. 현행 잠정 수가는 해당 시술의 1~3% 수준이라는 주장이다.",
-   "source": "Korea Biomedical Review",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34069",
-   "collected_at": "2026-12-04T06:42:09+09:00",
-   "id": "KR-2026-12-03-2"
-  },
-  {
-   "country": "GB",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-03",
-   "title_ko": "英 바츠헬스, AI 폐암 파일럿 유방암으로 확대",
-   "summary_ko": "바츠헬스 NHS 트러스트가 아스트라제네카와 18개월 프로젝트로 폐암 MDT 검토 간소화 AI 파일럿을 유방암으로 넓힌다. 폐암 파일럿에서 논의 5건 중 1건은 MDT 검토를 생략할 수 있었고 표준치료 판단은 임상의와 98% 일치했다.",
-   "source": "HTN",
-   "url": "https://htn.co.uk/2026/12/03/barts-health-to-extend-ai-lung-cancer-pilot-to-breast-cancer-cases/",
-   "collected_at": "2026-12-07T06:42:43+09:00",
-   "id": "GB-2026-12-03-2"
-  },
-  {
-   "country": "DE",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-12-03",
-   "title_ko": "獨 라우지츠에 6000만 유로 디지털 보건망 구축",
-   "summary_ko": "브란덴부르크 라우지츠 지역 부처간 실무그룹이 석탄 폐지 구조기금 6000만 유로를 디지털 보건 네트워크 구축에 승인했다. 입원·외래 진료를 연계하는 통합 모델로 새 진료구조를 실제 환경에서 검증해 표준진료로 확산하는 것이 목표다.",
-   "source": "Deutsches Ärzteblatt",
-   "url": "https://www.aerzteblatt.de/themen/digitalisierung/lausitz-erhalt-60-millionen-fur-digitales-gesundheitsnetzwerk-ff28c57a-8f8c-418d-9de9-a626c946c6d0",
-   "collected_at": "2026-12-07T06:42:43+09:00",
-   "id": "DE-2026-12-03-1"
-  },
-  {
-   "country": "SG",
-   "category": "event",
-   "importance": "low",
-   "date": "2026-12-02",
-   "date_end": "2026-12-04",
-   "city_ko": "싱가포르",
-   "title_ko": "Health 2.0 싱가포르 콘퍼런스 개최 예정",
-   "summary_ko": "디지털헬스·의료기술·데이터 기반 의료 모델을 주제로 한 Health 2.0 콘퍼런스가 마리나베이샌즈에서 열릴 예정이다. 행사 등록 사이트 기준 예상 참가자와 전시사는 각각 약 200명(곳) 규모다. 공식 웹사이트가 확인되지 않아 참고용으로 분류한다.",
-   "source": "Health2Conf",
-   "url": "https://www.eventbrite.com/e/1988890362614/",
-   "collected_at": "2026-10-27T14:50:00+09:00",
-   "id": "ev-SG-2026-12-02-1"
-  },
-  {
-   "country": "US",
-   "category": "event",
-   "importance": "high",
-   "date": "2026-11-29",
-   "date_end": "2026-12-03",
-   "city_ko": "시카고",
-   "title_ko": "RSNA 2026, 시카고서 개막",
-   "summary_ko": "북미영상의학회(RSNA) 연례 학술대회가 시카고 맥코믹 플레이스에서 열린다. 세계 최대 영상의학 행사로 영상 AI·딥러닝 솔루션 전시와 발표 비중이 크며, 국내 의료 AI 기업들도 해외 진출을 위해 매년 참가하는 핵심 무대다. 기술 전시는 11월 29일부터 12월 2일까지 운영된다.",
-   "source": "Radiological Society of North America (RSNA)",
-   "url": "https://www.rsna.org/annual-meeting/faculty-and-presenter-resources",
-   "collected_at": "2026-10-27T14:50:00+09:00",
-   "id": "ev-US-2026-11-29-1"
   }
  ]
 }
