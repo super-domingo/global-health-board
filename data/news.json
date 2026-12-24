@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T21:42:49Z",
- "briefing_date": "2026-12-23",
- "briefing_ko": "한국은 비대면진료 시행령이 확정돼 24일 제도화가 시행되고, EU는 이사회·의회가 MDR/IVDR 개정 협상 입장을 확정했다. 캐나다 의료AI 평가랩 출범, 영국 감사원의 NHS 전자환자기록 경고 등 의료 AI·데이터 거버넌스 이슈가 이어졌다. 다가오는 행사: 독일 메드텍서밋 2027(3월 10~11일, 뉘른베르크).",
+ "updatedAt": "2026-12-24T21:43:07Z",
+ "briefing_date": "2026-12-25",
+ "briefing_ko": "한국은 12월 24일 비대면진료가 정식 시행됐지만 의료계가 최종안 재검토를 요구하며 반발하고 있다. 싱가포르 NHG헬스는 AI 추정 해킹으로 약 110만 명 정보 유출 우려가 제기됐고, 미국 HHS 감찰관은 에픽 정보차단 의혹 조사를 강화했다. 다가오는 큰 행사: 2027-02-09 런던 Health of the Nation 2027.",
  "items": [
   {
    "country": "KR",
@@ -273,6 +273,20 @@
    "country": "GB",
    "category": "event",
    "importance": "low",
+   "date": "2027-02-09",
+   "date_end": "2027-02-09",
+   "city_ko": "런던",
+   "title_ko": "英 헬스 오브 더 네이션 2027, 런던 개최",
+   "summary_ko": "시티포럼이 런던 BT 원 브레이엄에서 여는 포럼으로, 영국 정부 10개년 보건계획의 디지털 전환·예방·데이터분석·AI 과제를 논의한다.",
+   "source": "Cityforum (Humanitix)",
+   "url": "https://events.humanitix.com/2026-health-of-the-nation",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "ev-GB-2027-02-09-1"
+  },
+  {
+   "country": "GB",
+   "category": "event",
+   "importance": "low",
    "date": "2027-02-04",
    "date_end": "2027-02-05",
    "city_ko": "버밍엄",
@@ -438,6 +452,126 @@
    "id": "ev-US-2027-01-06-2"
   },
   {
+   "country": "SG",
+   "category": "company",
+   "importance": "high",
+   "date": "2026-12-24",
+   "title_ko": "싱가포르 NHG헬스, AI 추정 해킹…110만 명 정보 유출 우려",
+   "summary_ko": "싱가포르 공공의료그룹 NHG헬스가 AI 도구를 이용한 것으로 추정되는 사이버공격을 받아 110만 명 이상의 이름·연락처·신분증번호 등이 노출됐을 수 있다고 Synapxe와 공동 발표했다. 접근은 8~9월 세 차례 있었고 12월 22일 발견됐다. 옹예쿵 보건장관은 데이터 변조·유출 증거와 금전 요구는 없다고 밝혔다.",
+   "source": "The Star (Reuters)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/24/singapore-healthcare-group-targeted-in-suspected-ai-hack-over-1-million-residents039-data-potentially-breached",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "SG-2026-12-24-1"
+  },
+  {
+   "country": "IL",
+   "category": "company",
+   "importance": "medium",
+   "date": "2026-12-23",
+   "title_ko": "以 나노엑스, 주력 X선 사업 중단·잔여자산 매각 검토",
+   "summary_ko": "나노엑스가 주력 Nanox.ARC 영상·OEM 사업을 접고 대부분 인력을 감축하며 잔여 자산 매각을 검토한다. 9월 말 현금은 2,660만 달러로 줄었고 CEO도 퇴임한다. 원격판독 USARAD는 유지하나 Nanox.AI 등의 향방은 불확실하다.",
+   "source": "Calcalist",
+   "url": "https://www.calcalistech.com/ctechnews/article/zs57lq6p8",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "IL-2026-12-23-1"
+  },
+  {
+   "country": "US",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-22",
+   "title_ko": "美 HHS 감찰관, 에픽 정보차단 의혹 조사 강화",
+   "summary_ko": "HHS 감찰관실이 전자의무기록 업체 에픽시스템즈가 환자·벤더의 전자건강정보 접근을 막았는지(정보차단) 조사를 강화하고 있다. 조사가 위반 판정으로 이어질지는 불확실하다.",
+   "source": "STAT",
+   "url": "https://statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "US-2026-12-22-1"
+  },
+  {
+   "country": "DE",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-22",
+   "title_ko": "獨 연방사회법원, 비만 DiGA 앱 보상가 상향 청구 기각",
+   "summary_ko": "연방사회법원이 비만 치료 디지털건강앱(DiGA) 제공사의 보상가 인상 청구를 기각했다. 중재위가 90일 218유로로 정한 가격은 제공사 요구 499.80유로에 크게 못 미친다. 법원은 중재위 산정 방식이 투명하다고 판단했다.",
+   "source": "Deutsches Ärzteblatt",
+   "url": "https://www.aerzteblatt.de/themen/digitalisierung/digitale-behandlung-von-adipositas-anbieter-scheitert-mit-klage-zu-vergutung-5cc59cc5-a962-4288-812c-f0692840fe4d",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "DE-2026-12-22-1"
+  },
+  {
+   "country": "GB",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-21",
+   "title_ko": "英 NHS, 8.38억 파운드 디지털 1차의료 프레임워크 조달 일정 확정",
+   "summary_ko": "NHS 잉글랜드가 8.38억 파운드 규모 디지털 1차의료 프레임워크 조달 일정을 확정했다. 기본 EPR 6.49억 파운드, 임상·운영 지원 1.35억 파운드, R&D 5,400만 파운드의 3개 로트로 구성된다. 계약 기간은 2028년 1월부터 2031년 1월까지다.",
+   "source": "HTN",
+   "url": "https://htn.co.uk/2026/12/21/nhse-confirms-dates-for-838m-digital-primary-care-framework-procurement/",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "GB-2026-12-21-1"
+  },
+  {
+   "country": "GB",
+   "category": "policy",
+   "importance": "low",
+   "date": "2026-12-21",
+   "title_ko": "英 웨일스, 국가 AI 거버넌스 프레임워크 발표",
+   "summary_ko": "웨일스 정부가 공공가치, 위험 비례 거버넌스, 인간 책임을 중심으로 한 국가 AI 거버넌스 프레임워크를 발표했다. AI 활용 사례마다 책임자 지정, 위험 문서화, 의미 있는 인간 감독을 요구하고 4단계로 등급을 매긴다.",
+   "source": "HTN",
+   "url": "https://htn.co.uk/2026/12/21/national-ai-governance-framework-for-wales-focuses-on-public-value-proportionality-and-human-accountability/",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "GB-2026-12-21-2"
+  },
+  {
+   "country": "KR",
+   "category": "policy",
+   "importance": "high",
+   "date": "2026-12-21",
+   "title_ko": "비대면진료 24일 정식 시행…초진 7일 처방·약국 수령 원칙",
+   "summary_ko": "개정 의료법에 따라 12월 24일부터 비대면진료가 제도화된다. 초진은 거주지와 같은 시·도 의료기관에서 7일치까지 처방받고 30일 예외는 연 1회 허용되며, 약은 약국 방문수령이 원칙이다. 공공 전산시스템은 2028년 개통 예정이라 복지부는 6개월 계도기간을 둔다.",
+   "source": "MTN 머니투데이방송",
+   "url": "https://news.mtn.co.kr/article/2026122116023337449",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "KR-2026-12-21-1"
+  },
+  {
+   "country": "KR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-21",
+   "title_ko": "비대면진료 최종안에 의료계 반발…의협 \"재검토·수정\"",
+   "summary_ko": "대한의사협회와 대한내과의사회가 복지부 하위법령 최종안이 플랫폼 업계 요구를 더 반영했다고 반발했다. 초진 30일 예외 처방 확대, 전화진료 범위 확대 등을 쟁점으로 꼽으며 공적 시스템 가동 전 본 사업 연기와 계도기간 연장을 요구했다.",
+   "source": "데일리메디",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=943921",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "KR-2026-12-21-2"
+  },
+  {
+   "country": "AR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-20",
+   "title_ko": "阿 정부, ANMAT 개편…보건기술평가 기능 흡수",
+   "summary_ko": "아르헨티나 정부가 대통령령 1497/2026으로 ANMAT을 '국가의약품·보건기술분석청'으로 개편했다. CONETEC·CATPROS의 보건기술평가 기능을 넘겨받아 비구속적 기술 권고를 내고, 화장품·식품 업무는 경제부와 SENASA로 이관된다.",
+   "source": "Infobae",
+   "url": "https://infobae.com/salud/2026/12/21/el-gobierno-reorganiza-la-anmat-cambio-de-nombre-nuevas-funciones-y-un-plan-de-modernizacion",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "AR-2026-12-20-1"
+  },
+  {
+   "country": "KR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-20",
+   "title_ko": "'임시' 딱지 떼는 비대면진료…초진은 거주지역서만",
+   "summary_ko": "재진은 최근 6개월 내 같은 증상으로 대면진료를 받은 기관에서 인정되며 지역·처방일수 제한이 없다. 13세 미만과 피부·안과·정신질환 등은 영상진료가 필요하고, 기관별 비중 30% 상한과 비만치료제 등 처방 금지 규정은 유지됐다. 전용 시스템은 2028년 1월 개통이 목표다.",
+   "source": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612202144015/amp",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "KR-2026-12-20-1"
+  },
+  {
    "country": "US",
    "category": "investment",
    "importance": "low",
@@ -592,6 +726,18 @@
    "url": "https://www.paho.org/es/noticias/17-12-2026-buenos-aires-marca-hito-regional-con-primera-aplicacion-modelo-madurez-digital",
    "collected_at": "2026-12-23T06:42:49+09:00",
    "id": "AR-2026-12-17-1"
+  },
+  {
+   "country": "AU",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-17",
+   "title_ko": "豪 디지털헬스 2026 결산…AI 도입에서 상호운용·거버넌스로",
+   "summary_ko": "2026년은 호주 디지털헬스가 AI 도입에서 구현·상호운용·규제 단계로 넘어간 해로 평가됐다. 7월부터 병리·영상 보고서의 MHR 의무 공유가 시작됐고 NSW 통합 환자기록이 27개 병원에서 가동됐으나, 다수 시스템이 MHR 보안 기준을 못 맞춘 점은 한계로 꼽혔다.",
+   "source": "Pulse+IT",
+   "url": "https://www.pulseit.news/australian-digital-health/australia-2026-year-in-review-turning-ambition-into-delivery/",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "AU-2026-12-17-1"
   },
   {
    "country": "US",
@@ -764,6 +910,30 @@
    "id": "AU-2026-12-15-3"
   },
   {
+   "country": "FR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-15",
+   "title_ko": "佛 공공 AI 보건 어시스턴트 기본구상 보고서 제출",
+   "summary_ko": "스테파니 리스트 보건장관이 건강보험공단이 운영할 무료·주권형 공공 AI 보건 어시스턴트의 기본구상 보고서(권고 23개)를 받았다. 2027년 봄 1단계, 2028년 마이 에스파스 상테 연계 개인 맞춤 2단계를 목표로 하며 진단·처방은 하지 않는다.",
+   "source": "Santé mentale",
+   "url": "https://santementale.fr/2026/12/assistant-public-dia-en-sante-le-rapport-de-cadrage-est-remis-les-travaux-sont-lances/",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "FR-2026-12-15-2"
+  },
+  {
+   "country": "AU",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-15",
+   "title_ko": "豪 AI 진료기록 Heidi 최고의료책임자, APM CEO로 이동",
+   "summary_ko": "AI 임상문서화 기업 Heidi의 글로벌 CMO 사이먼 코스 박사가 APM 디지털마켓 CEO로 옮긴다. Heidi 투자자·자문위원으로 남으며 양사는 제휴를 추진한다.",
+   "source": "Pulse+IT",
+   "url": "https://www.pulseit.news/australian-digital-health/simon-kos-departs-heidi-for-apm-role/",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "AU-2026-12-15-4"
+  },
+  {
    "country": "BR",
    "category": "policy",
    "importance": "medium",
@@ -836,6 +1006,18 @@
    "id": "CA-2026-12-14-2"
   },
   {
+   "country": "BR",
+   "category": "investment",
+   "importance": "low",
+   "date": "2026-12-14",
+   "title_ko": "伯 수리데이터, 보건 데이터 플랫폼 시드 300만헤알",
+   "summary_ko": "브라질 헬스테크 수리데이터가 트리악시스·크레스세라 공동 주도로 300만 헤알 시드 라운드를 유치했다. 민간보험 데이터 분석 플랫폼의 영업 확대와 AI 제품 개발에 쓸 예정이다.",
+   "source": "Startupi",
+   "url": "https://startupi.com.br/suridata-capta-3-milhoes-inteligencia-dados-saude-suplementar/",
+   "collected_at": "2026-12-25T06:43:07+09:00",
+   "id": "BR-2026-12-14-3"
+  },
+  {
    "country": "US",
    "category": "event",
    "importance": "medium",
@@ -848,150 +1030,6 @@
    "url": "https://cedars.cloud-cme.com/aimed",
    "collected_at": "2026-11-18T06:42:30+09:00",
    "id": "ev-US-2026-12-11-1"
-  },
-  {
-   "country": "US",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-12-11",
-   "title_ko": "美 FDA, GLP-1 원격의료업체에 경고장 추가 발송",
-   "summary_ko": "FDA가 승인 없이 세마글루타이드·티르제파타이드를 판매한 원격의료 업체에 경고장을 추가로 보냈다. 12월 9일 관보에서는 패혈증 예측 소프트웨어 등을 2등급 기기로 분류했다.",
-   "source": "RAPS",
-   "url": "https://www.raps.org/resource/this-week-at-fda-dems-target-rfk-in-new-congress-fda-targets-glp-1-telehealth-firms-and-cdrh-has-renamed-ai.html",
-   "collected_at": "2026-12-14T06:42:23+09:00",
-   "id": "US-2026-12-11-1"
-  },
-  {
-   "country": "BR",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-11",
-   "title_ko": "伯 헬스테크 Caren, 英 디지털헬스 프로그램 선정",
-   "summary_ko": "AI와 게이미피케이션으로 임상 데이터를 실행 가능한 행동으로 바꾸는 브라질 Caren이 영국 DigitalHealth.London Pathfinder 1기에 선정됐다. 20개 기업이 2026년 12월부터 2027년 2월까지 참여한다.",
-   "source": "Saúde Digital News",
-   "url": "https://saudedigitalnews.com.br/11/12/2026/healthtech-brasileira-e-selecionada-para-programa-de-inovacao-do-reino-unido/",
-   "collected_at": "2026-12-14T06:42:23+09:00",
-   "id": "BR-2026-12-11-1"
-  },
-  {
-   "country": "GB",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-12-11",
-   "title_ko": "英 MHRA, AI 의료기기 사전 변경관리계획 초안 공개",
-   "summary_ko": "영국 MHRA가 AI·소프트웨어 의료기기 제조사가 인증기관과 사전에 변경 범위를 합의해 업데이트마다 재승인을 받지 않도록 하는 변경관리계획(PCCP) 초안을 공개했다. 정부가 수용한 AI 규제 국가위원회 권고 44건 중 처음 이행된 사례이며 의견 수렴은 2027년 2월 12일까지다.",
-   "source": "GOV.UK (MHRA)",
-   "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
-   "collected_at": "2026-12-18T06:42:30+09:00",
-   "id": "GB-2026-12-11-1"
-  },
-  {
-   "country": "GB",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-12-11",
-   "title_ko": "英 감사원, NHS 전자환자기록 성과·디지털 인력 이탈 경고",
-   "summary_ko": "영국 국가감사원(NAO)은 2026년 3월까지 NHS 트러스트의 94%가 전자환자기록(EPR)을 도입했다고 밝혔다. 다만 연합데이터플랫폼(FDP) 예상 비용이 2029년까지 1억6,300만 파운드에서 5억7,000만 파운드로 늘었고, 1년 새 디지털·데이터 인력 약 2,000명이 빠져나갔다고 지적했다. 2030년 단일 환자기록 목표는 도전적이라고 평가했다.",
-   "source": "영국 국가감사원(NAO)",
-   "url": "https://www.nao.org.uk/press-releases/nhs-makes-progress-on-integrating-digital-patient-records",
-   "collected_at": "2026-12-23T06:42:49+09:00",
-   "id": "GB-2026-12-11-2"
-  },
-  {
-   "country": "US",
-   "category": "company",
-   "importance": "medium",
-   "date": "2026-12-10",
-   "title_ko": "美 Zocdoc, ChatGPT 내 실시간 진료 예약 연동",
-   "summary_ko": "Zocdoc이 OpenAI와 연동해 ChatGPT 이용자가 보험 적용 의료진을 검색하고 실시간으로 예약할 수 있게 했다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/12/10/zocdoc-powers-real-time-appointment-booking-patients-chatgpt/",
-   "collected_at": "2026-12-11T06:42:20+09:00",
-   "id": "US-2026-12-10-1"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "medium",
-   "date": "2026-12-10",
-   "title_ko": "美 Ascertain, 에이전틱 AI로 2,400만달러 유치",
-   "summary_ko": "Ascertain이 전문 진료기관·병원의 사전승인, 자격 확인, 의뢰 조정을 자동화하는 AI 에이전트 확대를 위해 2,400만 달러를 조달했다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/12/10/ascertain-announces-24-million-strategic-financing-agentic-ai-specialty-care/",
-   "collected_at": "2026-12-11T06:42:20+09:00",
-   "id": "US-2026-12-10-2"
-  },
-  {
-   "country": "GB",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-10",
-   "title_ko": "英 험버 NHS 트러스트, EPR·디지털 사업 성과 공유",
-   "summary_ko": "험버 티칭 NHS 재단 트러스트가 전자의무기록(EPR)과 디지털 프로그램으로 거둔 성과를 공개했다.",
-   "source": "HTN",
-   "url": "https://htn.co.uk/2026/12/10/humber-teaching-shares-benefits-realised-through-epr-and-digital-programmes/",
-   "collected_at": "2026-12-11T06:42:20+09:00",
-   "id": "GB-2026-12-10-1"
-  },
-  {
-   "country": "DE",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-10",
-   "title_ko": "獨 의사·심리치료사 3분의 2, 업무에 AI 챗봇 사용",
-   "summary_ko": "독일 의사·심리치료사 1,079명 설문에서 67.6%가 업무에 AI 챗봇을 쓴다고 답했다. 약 3분의 1이 매일 사용하며 90%가 ChatGPT 등 범용 도구이고, 17.1%는 환자 관련 정보를 입력했다.",
-   "source": "Deutsches Ärzteblatt",
-   "url": "https://www.aerzteblatt.de/themen/digitalisierung/zwei-drittel-der-arzte-und-psychotherapeuten-nutzen-chatbots-im-berufsalltag-3cdb68e6-af41-486e-928d-8757cd8ad46d",
-   "collected_at": "2026-12-11T06:42:20+09:00",
-   "id": "DE-2026-12-10-1"
-  },
-  {
-   "country": "AU",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-12-10",
-   "title_ko": "濠 헬스다이렉트 20주년, 간호사 상담 전국 확대",
-   "summary_ko": "호주 국가 가상진료 기관 헬스다이렉트가 설립 20주년을 맞았다. 간호사 트리아지 서비스를 전국으로 확대하고 생성형 AI 기반 대화형 건강정보 도구를 개발할 계획이다.",
-   "source": "Pulse+IT",
-   "url": "https://www.pulseit.news/australian-digital-health/healthdirect-marks-20-years-as-triage-service-extended/",
-   "collected_at": "2026-12-11T06:42:20+09:00",
-   "id": "AU-2026-12-10-1"
-  },
-  {
-   "country": "KR",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-10",
-   "title_ko": "韓 CG메드텍, 3D프린팅 척추 임플란트 자체생산 허가",
-   "summary_ko": "CG메드텍이 의정부 신공장에서 3D프린팅 경추 케이지 자체 생산 허가를 11월에 받았다. 제조비를 40~60% 낮출 것으로 기대하며 2027년 1분기 양산·국내 판매를 시작할 계획이다.",
-   "source": "Korea Biomedical Review",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34164",
-   "collected_at": "2026-12-11T06:42:20+09:00",
-   "id": "KR-2026-12-10-1"
-  },
-  {
-   "country": "KR",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-12-10",
-   "title_ko": "식약처, 의료기기 AI 가짜 전문가 광고 금지 시행",
-   "summary_ko": "식약처가 의료기기법 시행규칙 개정을 10일부터 시행했다. AI로 만든 가상의 의사·약사가 제품을 보증·추천하는 오인 광고를 금지하고, 위반 시 판매정지 15일부터 최대 6개월까지 단계적으로 처분한다. 긴급도입 의료기기 공급 절차와 등급 사전검토 대상 확대도 포함됐다.",
-   "source": "머니투데이(supple.kr)",
-   "url": "https://supple.kr/news/cmxgw3tm1xpalffe8kbq2rwb8",
-   "collected_at": "2026-12-14T06:42:23+09:00",
-   "id": "KR-2026-12-10-2"
-  },
-  {
-   "country": "KR",
-   "category": "company",
-   "importance": "medium",
-   "date": "2026-12-10",
-   "title_ko": "의료AI 신의료기술평가 지연…뷰노·에이티릭스 타격",
-   "summary_ko": "한국보건의료연구원의 신의료기술평가가 지연돼 뷰노 Med-DeepCARS와 에이티릭스 VitalCare의 결과가 내년으로 넘어갔다. 병원 계약이 주춤하며 뷰노의 3분기 누적 매출은 35.4% 감소했고 구조조정과 유상증자 연기로 이어졌다. 업계는 명확한 평가 기준을 요구하고 있다.",
-   "source": "머니투데이 thebio",
-   "url": "https://www.mt.co.kr/en/thebio/2026/12/10/2026121013582856430",
-   "collected_at": "2026-12-23T06:42:49+09:00",
-   "id": "KR-2026-12-10-3"
   }
  ]
 }
