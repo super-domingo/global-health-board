@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-24T21:43:07Z",
- "briefing_date": "2026-12-25",
- "briefing_ko": "한국은 12월 24일 비대면진료가 정식 시행됐지만 의료계가 최종안 재검토를 요구하며 반발하고 있다. 싱가포르 NHG헬스는 AI 추정 해킹으로 약 110만 명 정보 유출 우려가 제기됐고, 미국 HHS 감찰관은 에픽 정보차단 의혹 조사를 강화했다. 다가오는 큰 행사: 2027-02-09 런던 Health of the Nation 2027.",
+ "updatedAt": "2026-12-27T21:42:47Z",
+ "briefing_date": "2026-12-28",
+ "briefing_ko": "연말 연휴로 12월 25~28일 신규 소식은 드물었다. 미국은 Elucid(GE헬스케어 참여 8천만 달러 시리즈D) 등 AI 영상·운영 스타트업 투자가 이어졌고, 영국은 NHS 앱 AI 분류 도입 입찰이 공고됐다. 브라질 ANVISA는 의료기기 소프트웨어 Q&A 2판을 공개했다. 다가오는 큰 행사: 2027-02-09 런던 Health of the Nation 2027.",
  "items": [
   {
    "country": "KR",
@@ -184,6 +184,20 @@
    "url": "https://learntelehealth.org/dhs27/",
    "collected_at": "2026-12-04T06:42:09+09:00",
    "id": "ev-US-2027-02-23-1"
+  },
+  {
+   "country": "US",
+   "category": "event",
+   "importance": "medium",
+   "date": "2027-02-23",
+   "date_end": "2027-02-24",
+   "city_ko": "뉴욕",
+   "title_ko": "美 ACI 헬스케어·생명과학 AI 서밋, 뉴욕 개최",
+   "summary_ko": "미국 콘퍼런스 인스티튜트(ACI)가 제4회 헬스케어·생명과학 AI 서밋을 뉴욕시 변호사협회 건물에서 연다. 의료 AI 거버넌스, 계약, 규제 집행, 책임 문제를 다루며 2월 22일에는 사전 워크숍이 열린다.",
+   "source": "American Conference Institute",
+   "url": "https://www.americanconference.com/healthcare-life-sciences-ai/",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "ev-US-2027-02-23-2"
   },
   {
    "country": "CA",
@@ -464,6 +478,42 @@
    "id": "SG-2026-12-24-1"
   },
   {
+   "country": "BR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-24",
+   "title_ko": "브라질 ANVISA, 의료기기 소프트웨어 Q&A 2판 공개",
+   "summary_ko": "ANVISA가 RDC 657/2022 관련 의료기기 소프트웨어(SaMD) 질의응답 2판을 냈다. 분류부터 기술감시까지 9개 부문으로 구성되며 AI 기반 소프트웨어 항목이 추가됐다. 법적 구속력은 없다.",
+   "source": "ANVISA",
+   "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-publica-nova-versao-de-perguntas-e-respostas-sobre-software-como-dispositivo-medico",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "BR-2026-12-24-1"
+  },
+  {
+   "country": "KR",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-24",
+   "title_ko": "루닛, MSCI ESG 등급 CCC→AA 1년 만에 도약",
+   "summary_ko": "의료AI 기업 루닛의 MSCI ESG 등급이 1년 만에 CCC에서 AA로 올라 '리더' 등급에 진입했다. SBTi 승인 감축목표, 데이터 보안·거버넌스 개선이 반영됐으며 에코바디스 실버 메달도 2년 연속 획득했다.",
+   "source": "Korea Biomedical Review",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34312",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "KR-2026-12-24-1"
+  },
+  {
+   "country": "CN",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-24",
+   "title_ko": "中 알리건강 의사용 AI '수소이온', 알리바바 70% 지분 인수 이후 쟁점",
+   "summary_ko": "알리바바 계열사가 의사용 의료AI '수소이온(氢离子)' 운영사 지분 70%를 확보했다. 독립 평가에서 속도·정보 정리는 강점이나 복잡한 임상 과제에서 오류가 지적됐고, 제약 마케팅 등 상업 이해와 임상 객관성의 공존이 과제로 제기됐다.",
+   "source": "虎嗅",
+   "url": "https://m.huxiu.com/article/4916747.html",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "CN-2026-12-24-1"
+  },
+  {
    "country": "IL",
    "category": "company",
    "importance": "medium",
@@ -474,6 +524,18 @@
    "url": "https://www.calcalistech.com/ctechnews/article/zs57lq6p8",
    "collected_at": "2026-12-25T06:43:07+09:00",
    "id": "IL-2026-12-23-1"
+  },
+  {
+   "country": "AU",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-23",
+   "title_ko": "豪 의료데이터 사일로 해소 과제…Share by Default·SDPR 주목",
+   "summary_ko": "호주는 디지털헬스 인프라에 대규모 투자했지만 병원·일반의원 간 환자정보 적시 공유는 여전히 어렵다. NSW 단일디지털환자기록(SDPR)과 Share by Default 등이 격차를 좁히나 분절된 시스템이 남아 있다.",
+   "source": "Pulse+IT",
+   "url": "https://www.pulseit.news/australian-digital-health/qa-breaking-down-australias-healthcare-data-silos/",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "AU-2026-12-23-1"
   },
   {
    "country": "US",
@@ -546,6 +608,42 @@
    "url": "https://dailymedi.com/news/news_view.php?wr_id=943921",
    "collected_at": "2026-12-25T06:43:07+09:00",
    "id": "KR-2026-12-21-2"
+  },
+  {
+   "country": "US",
+   "category": "investment",
+   "importance": "low",
+   "date": "2026-12-21",
+   "title_ko": "美 Quantivly, 750만弗 시리즈A…영상의학 운영 AI",
+   "summary_ko": "보스턴아동병원 스핀오프 Quantivly가 Health Enterprise Partners 주도로 750만 달러 시리즈A를 유치했다. 스캐너·RIS·PACS 데이터를 연결해 일정·프로토콜·청구 감사를 돕는 에이전트를 확대한다.",
+   "source": "HIT Consultant",
+   "url": "https://hitconsultant.net/2026/12/21/quantivly-raises-7-5-million-series-a-radiology-operations-ai-care-traffic-control/",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "US-2026-12-21-1"
+  },
+  {
+   "country": "GB",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-21",
+   "title_ko": "英 NHS 앱 AI 분류·진료안내 도입 입찰 공고",
+   "summary_ko": "센트럴 이스트 통합케어위원회(ICB)가 NHS 앱을 통해 제공할 AI 기반 환자 분류·진료 안내 SaaS 조달 공고를 냈다. 계약 규모는 40만 파운드로 2028년 4월까지이며 2030년까지 연장 가능하다. 입찰 마감은 2027년 1월 25일이다.",
+   "source": "HTN",
+   "url": "https://htn.co.uk/2026/12/21/central-east-icb-looks-to-procure-nhs-app-ai-triage-and-care-navigation-solution/",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "GB-2026-12-21-3"
+  },
+  {
+   "country": "IL",
+   "category": "investment",
+   "importance": "low",
+   "date": "2026-12-21",
+   "title_ko": "以 페닉스헬스 임상시험 AI, Bioforum에 매각",
+   "summary_ko": "이스라엘 개발자 도론 레비가 6개월간 혼자 만든 임상시험 AI 플랫폼 페닉스헬스가 임상시험수탁기관 Bioforum에 인수된다. 금액은 비공개이나 수백만 달러 안팎으로 추정된다. 병원·제약사·시험기관 간 데이터 전송과 불일치 점검을 자동화한다.",
+   "source": "Calcalist",
+   "url": "https://www.calcalistech.com/ctechnews/article/skrauou11qx",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "IL-2026-12-21-1"
   },
   {
    "country": "AR",
@@ -812,6 +910,18 @@
    "id": "KR-2026-12-16-2"
   },
   {
+   "country": "US",
+   "category": "investment",
+   "importance": "low",
+   "date": "2026-12-16",
+   "title_ko": "美 SuperDial, 3850만弗 시리즈B 유치",
+   "summary_ko": "샌프란시스코의 의료 수납(RCM) AI 기업 SuperDial이 지분과 부채를 합쳐 3850만 달러 시리즈B를 마감했다. N47이 지분 투자를 주도했고 누적 조달액은 5000만 달러를 넘는다.",
+   "source": "HIT Consultant",
+   "url": "https://hitconsultant.net/2026/12/16/superdial-raises-38-5m-scale-ai-platform-healthcare-revenue-cycle-teams/",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "US-2026-12-16-2"
+  },
+  {
    "country": "DE",
    "category": "event",
    "importance": "low",
@@ -934,102 +1044,28 @@
    "id": "AU-2026-12-15-4"
   },
   {
-   "country": "BR",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-12-14",
-   "title_ko": "브라질 보건단체 30곳, AI 법안 표결 전 충분한 검토 시간 요구",
-   "summary_ko": "브라질 보건 분야 30개 단체가 AI 규제 법안(PL 2.338/2023)을 표결하기 전에 새 보고서를 공개하고 기술 검토와 업계 논의 시간을 보장해 달라고 공동 요청했다. 위험 등급 분류가 임상 의사결정 지원부터 병원 운영·연구까지 의료 전반에 영향을 준다고 우려했다.",
-   "source": "Saúde Digital News",
-   "url": "https://saudedigitalnews.com.br/14/12/2026/30-entidades-da-saude-pedem-prazo-adequado-para-analise-do-marco-legal-da-inteligencia-artificial/",
-   "collected_at": "2026-12-16T06:41:39+09:00",
-   "id": "BR-2026-12-14-1"
-  },
-  {
-   "country": "BR",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-14",
-   "title_ko": "브라질 Padre Pio 의료센터, MV 솔루션으로 병원 디지털화",
-   "summary_ko": "상파울루주 카출레이라 파울리스타의 자선 의료기관 Centro Médico Padre Pio가 24시간 병원 전환을 앞두고 MV 기술로 업무를 디지털화했다. 전자 서명·전자 기록 도입으로 종이 사용이 크게 줄고 응급 환자 체류 시간도 단축됐다.",
-   "source": "Saúde Digital News",
-   "url": "https://saudedigitalnews.com.br/14/12/2026/rumo-a-hospital-24h-centro-medico-padre-pio-reduz-60-do-uso-de-papel-em-digitalizacao-com-a-mv/",
-   "collected_at": "2026-12-16T06:41:39+09:00",
-   "id": "BR-2026-12-14-2"
-  },
-  {
-   "country": "AU",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-12-14",
-   "title_ko": "豪 DHCRC 8년 사업 종료, 후속 기구 출범",
-   "summary_ko": "디지털헬스 협동연구센터(DHCRC)가 8년 프로그램 종료에 맞춰 디지털헬스 연구성과를 보건체계 개선으로 잇는 독립 국가기구 Future Health Australia를 설립했다. 성과를 담은 임팩트 리포트도 함께 공개했다.",
-   "source": "Pulse+IT",
-   "url": "https://www.pulseit.news/australian-digital-health/dhcrc-unveils-successor-as-eight-year-program-concludes/",
-   "collected_at": "2026-12-16T06:41:39+09:00",
-   "id": "AU-2026-12-14-1"
-  },
-  {
-   "country": "AU",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-14",
-   "title_ko": "豪 HealthLink 노인돌봄 전자의뢰 20만건 돌파",
-   "summary_ko": "HealthLink의 My Aged Care 전자의뢰(e-referral) 서비스가 2019년 출시 이후 노인돌봄 평가 의뢰 20만건을 넘겼다. 5,000곳 넘는 의료기관이 이용했으며 보건·장애·고령부와 협력해 운영한다.",
-   "source": "Pulse+IT",
-   "url": "https://www.pulseit.news/australian-digital-health/healthlink-my-aged-care-e-referrals-pass-200000/",
-   "collected_at": "2026-12-16T06:41:39+09:00",
-   "id": "AU-2026-12-14-2"
-  },
-  {
-   "country": "CA",
-   "category": "company",
-   "importance": "medium",
-   "date": "2026-12-14",
-   "title_ko": "加 의사협회, 1000만 달러 규모 의료 AI 평가랩 출범",
-   "summary_ko": "캐나다의사협회(CMA) 재단이 1000만 캐나다달러를 투입해 보건 AI 평가랩을 연다. 온타리오 우먼스칼리지병원에서 시작해 BC주·퀘벡주로 확대하며, 해외 개발 AI 도구의 성능 데이터 공백을 메우는 것이 목표다.",
-   "source": "The Logic",
-   "url": "https://thelogic.co/briefing/canadian-medical-association-launches-10m-lab-to-evaluate-ai-tools/",
-   "collected_at": "2026-12-18T06:42:30+09:00",
-   "id": "CA-2026-12-14-1"
-  },
-  {
-   "country": "CA",
-   "category": "company",
-   "importance": "medium",
-   "date": "2026-12-14",
-   "title_ko": "加 의사협회·여성대학병원, 의료AI 평가랩 출범",
-   "summary_ko": "캐나다의사협회(CMA)와 우먼스칼리지병원이 토론토에 의료 AI 도구를 평가하는 랩을 열었다. 의료서비스 개선에 쓸 수 있는 AI 도구를 검증하는 것이 목적이다.",
-   "source": "CTV News(캐나다 프레스)",
-   "url": "https://www.ctvnews.ca/toronto/local/article/new-ontario-health-lab-to-assess-ai-tools-in-healthcare-launches/",
-   "collected_at": "2026-12-23T06:42:49+09:00",
-   "id": "CA-2026-12-14-2"
-  },
-  {
-   "country": "BR",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-12-14",
-   "title_ko": "伯 수리데이터, 보건 데이터 플랫폼 시드 300만헤알",
-   "summary_ko": "브라질 헬스테크 수리데이터가 트리악시스·크레스세라 공동 주도로 300만 헤알 시드 라운드를 유치했다. 민간보험 데이터 분석 플랫폼의 영업 확대와 AI 제품 개발에 쓸 예정이다.",
-   "source": "Startupi",
-   "url": "https://startupi.com.br/suridata-capta-3-milhoes-inteligencia-dados-saude-suplementar/",
-   "collected_at": "2026-12-25T06:43:07+09:00",
-   "id": "BR-2026-12-14-3"
-  },
-  {
    "country": "US",
-   "category": "event",
+   "category": "investment",
    "importance": "medium",
-   "date": "2026-12-11",
-   "date_end": "2026-12-12",
-   "city_ko": "로스앤젤레스",
-   "title_ko": "美 시더스사이나이·UHN 제3회 의료 AI 심포지엄 개최",
-   "summary_ko": "시더스사이나이와 캐나다 UHN이 공동 주최하는 제3회 의료 AI 심포지엄이 12월 11~12일 시더스사이나이 하비 모스 콘퍼런스센터에서 열린다. 주제는 '예측에서 처방으로: 의료 AI의 다음 시대'다.",
-   "source": "Cedars-Sinai CME",
-   "url": "https://cedars.cloud-cme.com/aimed",
-   "collected_at": "2026-11-18T06:42:30+09:00",
-   "id": "ev-US-2026-12-11-1"
+   "date": "2026-12-15",
+   "title_ko": "美 Elucid, GE헬스케어 참여 8000만弗 시리즈D",
+   "summary_ko": "보스턴 기반 심혈관 AI 기업 Elucid가 시리즈D를 8000만 달러로 증액했다. 누적 조달액은 약 2억1000만 달러이며, 자금은 Plaque-IQ·FFR-IQ 소프트웨어의 상용화와 임상근거 연구에 쓰인다.",
+   "source": "HIT Consultant",
+   "url": "https://hitconsultant.net/2026/12/15/elucid-upsizes-series-d-financing-80-million-ge-healthcare-iag-capital-partners/",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "US-2026-12-15-1"
+  },
+  {
+   "country": "GB",
+   "category": "policy",
+   "importance": "low",
+   "date": "2026-12-15",
+   "title_ko": "英 스코틀랜드, 보건·복지 AI 도입 프레임워크 공개",
+   "summary_ko": "스코틀랜드 정부가 보건·사회복지 분야의 AI 안전·윤리 활용을 위한 정책 프레임워크를 발표했다. 거버넌스, 위험관리, 인력, 투명성을 다루고 조직별로 적용할 AI 수명주기를 제시한다. 향후 AI 허브 설립도 계획한다.",
+   "source": "HTN",
+   "url": "https://htn.co.uk/2026/12/15/scotland-launches-ai-and-adoption-framework/",
+   "collected_at": "2026-12-28T06:42:47+09:00",
+   "id": "GB-2026-12-15-1"
   }
  ]
 }
