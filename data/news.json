@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-29T21:42:05Z",
- "briefing_date": "2026-12-30",
- "briefing_ko": "연말 새 소식은 많지 않았으나, 美 엘립시스헬스의 7천만달러 시리즈B 등 투자 열기가 이어졌다. 獨 gematik은 전자투약계획(ePA)을 2027년 초 전국 도입한다고 밝혔고, 이스라엘은 알파타우 췌장암 치료기기를 세계 최초로 승인했다. 다가오는 큰 행사: 2027-01-06 CES 2027, 01-11 JP모건 헬스케어 콘퍼런스(미국).",
+ "updatedAt": "2026-12-31T21:41:42Z",
+ "briefing_date": "2027-01-01",
+ "briefing_ko": "연말 연초 소식은 한산한 가운데, 멘로벤처스는 2026년 미국 의료 AI 지출이 37억 달러로 2.5배 늘었다고 분석했다. 한국에서는 의료 AI 수가를 기존 수가 비율로 정하는 방식에 대한 비판 칼럼이 나왔고, 브라질은 의료 AI 확산에 따른 사이버 보안 경고가 이어졌다. 다가오는 행사: KIMES 2027(3월 18~21일, 서울 코엑스).",
  "items": [
   {
    "country": "KR",
@@ -128,6 +128,20 @@
    "url": "https://www.health.tech/",
    "collected_at": "2026-12-16T06:41:39+09:00",
    "id": "ev-CH-2027-03-02-1"
+  },
+  {
+   "country": "US",
+   "category": "event",
+   "importance": "low",
+   "date": "2027-03-01",
+   "date_end": "2027-03-04",
+   "city_ko": "메릴랜드주 하이츠빌",
+   "title_ko": "美 MDIC 이노베이터스 포럼 2027, 메릴랜드 개최",
+   "summary_ko": "의료기기혁신컨소시엄(MDIC)이 주최하는 포럼으로 전산 모델링·시뮬레이션, 실사용데이터 기반 규제 근거, 연결형 디지털 헬스케어 등을 다룬다. 메드테크 규제·디지털 의료기기 동향을 확인할 수 있는 행사다.",
+   "source": "MDIC",
+   "url": "https://mdic.org/forum-event/2027-mdic-innovators-forum/",
+   "collected_at": "2027-01-01T06:41:42+09:00",
+   "id": "ev-US-2027-03-01-1"
   },
   {
    "country": "SG",
@@ -466,6 +480,42 @@
    "id": "ev-US-2027-01-06-2"
   },
   {
+   "country": "US",
+   "category": "company",
+   "importance": "medium",
+   "date": "2026-12-30",
+   "title_ko": "멘로벤처스 \"2026 의료 AI 지출 37억 달러, 2.5배 급증\"",
+   "summary_ko": "멘로벤처스 보고서에 따르면 의료 AI 지출이 2.5배 늘어 37억 달러에 달했다. 의료기관이 28억 5천만 달러(77%)를 차지했고 생명과학 분야는 3천만 달러에서 7억 달러로 뛰었다. 지불자(보험사)의 43%는 의료기관의 AI 코딩 도구가 의료비 증가 추세를 키웠다고 답했다.",
+   "source": "HIT Consultant",
+   "url": "https://hitconsultant.net/2026/12/30/menlo-ventures-2026-state-of-ai-in-healthcare-report/",
+   "collected_at": "2027-01-01T06:41:42+09:00",
+   "id": "US-2026-12-30-1"
+  },
+  {
+   "country": "US",
+   "category": "investment",
+   "importance": "low",
+   "date": "2026-12-30",
+   "title_ko": "美 XiFin, ImageMoverMD 인수",
+   "summary_ko": "수익주기관리 업체 XiFin이 ImageMoverMD를 인수해 100% 자회사로 편입했다. 진료 현장 문서화·자동 청구 포착 기능을 XiFin의 AI 수익주기 플랫폼과 결합한다. 인수 금액은 공개되지 않았다.",
+   "source": "HIT Consultant",
+   "url": "https://hitconsultant.net/2026/12/30/xifin-acquires-imagemover-pharmacy-clinical-workflow-medical-billing/",
+   "collected_at": "2027-01-01T06:41:42+09:00",
+   "id": "US-2026-12-30-2"
+  },
+  {
+   "country": "BR",
+   "category": "company",
+   "importance": "low",
+   "date": "2026-12-30",
+   "title_ko": "브라질 의료 AI 확산 속 사이버 보안 경고",
+   "summary_ko": "Comparitech 자료 기준 브라질 의료기관은 2026년 상반기 랜섬웨어 공격 410건을 겪어 직전 반기보다 14% 늘었다. 프루프포인트는 AI 도입이 충분한 통제 없이 진행되고 있다며 2027년 거버넌스 강화를 권고했다.",
+   "source": "Saúde Digital News",
+   "url": "https://saudedigitalnews.com.br/30/12/2026/proofpoint-alerta-para-riscos-da-ia-na-saude-e-defende-reforco-da-governanca-cibernetica-em-2027/",
+   "collected_at": "2027-01-01T06:41:42+09:00",
+   "id": "BR-2026-12-30-1"
+  },
+  {
    "country": "DE",
    "category": "policy",
    "importance": "medium",
@@ -500,6 +550,18 @@
    "url": "https://htn.co.uk/2026/12/29/somerset-icb-awards-1-million-contract-for-digital-mental-health-services-for-children-and-young-people/",
    "collected_at": "2026-12-30T06:42:05+09:00",
    "id": "GB-2026-12-29-2"
+  },
+  {
+   "country": "KR",
+   "category": "policy",
+   "importance": "medium",
+   "date": "2026-12-29",
+   "title_ko": "의료 AI 수가, 기존 수가 비율 방식 비판",
+   "summary_ko": "[칼럼] 의료 AI를 기존 의료행위의 부수 기술로 보고 기존 수가의 일정 비율로 보상하려는 국내 방안이 시대에 뒤처졌다고 지적한다. 미국이 AI를 독립 서비스로 인정하고 건강 성과에 연계해 보상하는 흐름과 대비시키며, AI 보상을 과도하게 억제하면 다른 의료행위 지출이 늘어나는 풍선효과가 우려된다고 본다. 행위별 수가제에서 가치 기반 지불제도로의 전환을 주장한다.",
+   "source": "최윤섭의 디지털 헬스케어",
+   "url": "https://www.yoonsupchoi.com/2026/12/29/medical-ai-reimbursement/",
+   "collected_at": "2027-01-01T06:41:42+09:00",
+   "id": "KR-2026-12-29-1"
   },
   {
    "country": "IL",
@@ -728,174 +790,6 @@
    "url": "https://www.khan.co.kr/article/202612202144015/amp",
    "collected_at": "2026-12-25T06:43:07+09:00",
    "id": "KR-2026-12-20-1"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-12-18",
-   "title_ko": "美 소아비만 가상클리닉 빈, 1,500만달러 시드",
-   "summary_ko": "소아비만 가상 클리닉 빈(옛 헤이 누리)이 헤드라인 주도로 1,500만 달러 시드 투자를 받았다. 31개 주에서 500여 개 보험과 연계해 서비스하며 전국 확대에 쓸 계획이다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/12/18/bean-raises-15-million-expand-insurance-covered-childhood-obesity-care-nationwide/",
-   "collected_at": "2026-12-21T06:42:02+09:00",
-   "id": "US-2026-12-18-1"
-  },
-  {
-   "country": "BR",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-12-18",
-   "title_ko": "伯 DTO, FINEP서 760만 헤알 받아 소아 AI 개발",
-   "summary_ko": "브라질 헬스테크 DTO(DataOpera)가 FINEP에서 760만 헤알의 무상 자금을 받아 소아과 생성형 AI 어시스턴트 APIA를 개발한다. 마리타카 AI의 사비아 모델을 활용하며 상파울루대 병원 등이 참여한다.",
-   "source": "Saúde Digital News",
-   "url": "https://saudedigitalnews.com.br/18/12/2026/com-r-76-milhoes-da-finep-healthtech-brasileira-desenvolvera-ia-especializada-em-pediatria/",
-   "collected_at": "2026-12-21T06:42:02+09:00",
-   "id": "BR-2026-12-18-1"
-  },
-  {
-   "country": "KR",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-18",
-   "title_ko": "명지병원·액티메디, AI 진료기록 작성·연구 협약",
-   "summary_ko": "명지병원이 디지털헬스 기업 액티메디와 AI 기반 의무기록 초안 작성, 공동연구, 디지털 케어 서비스 협약을 맺었다. 정형외과 무릎 환자부터 진료 녹취를 AI가 기록 초안으로 변환하고 의료진이 검토한다.",
-   "source": "Korea Biomedical Review",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34254",
-   "collected_at": "2026-12-21T06:42:02+09:00",
-   "id": "KR-2026-12-18-1"
-  },
-  {
-   "country": "KR",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-18",
-   "title_ko": "디지털헬스산업협회, 기업 시장진출 지원 확대",
-   "summary_ko": "한국디지털헬스산업협회는 상용화 지원사업을 통해 482건의 비즈니스 상담, 2년간 매출 약 32억 원·투자 73억 원 성과를 냈다고 밝혔다. 2027년에도 사업을 이어가고 규제 장벽 해소를 정부에 건의할 계획이다.",
-   "source": "Korea Biomedical Review",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34251",
-   "collected_at": "2026-12-21T06:42:02+09:00",
-   "id": "KR-2026-12-18-2"
-  },
-  {
-   "country": "BR",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-12-17",
-   "title_ko": "브라질 보건부, 인체 대상 연구 국가 플랫폼 개발",
-   "summary_ko": "브라질 보건부가 임상연구법의 거버넌스 모델을 운영할 신규 인체연구 국가 플랫폼을 개발 중이며, 점차 Plataforma Brasil을 대체한다. 연구 제출·심사·모니터링을 간소화하며, 신규 임상시험 순위는 18위에서 12위로 올랐다.",
-   "source": "Saúde Digital News",
-   "url": "https://saudedigitalnews.com.br/17/12/2026/desenvolvida-pelo-ministerio-da-saude-nova-plataforma-nacional-de-pesquisa-com-seres-humanos-promete-organizar-melhor-o-caminho-dos-estudos-no-pais/",
-   "collected_at": "2026-12-18T06:42:30+09:00",
-   "id": "BR-2026-12-17-1"
-  },
-  {
-   "country": "BR",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-17",
-   "title_ko": "브라질 오민트 사우지, AI 기반 기업 건강관리 허브 출시",
-   "summary_ko": "오민트 사우지가 AI·데이터 분석으로 기업의 건강 리스크를 예측하고 복리후생을 관리하는 'Omint Hub'를 내놨다. 디지털 검진, 비대면 진료, 웨어러블 연동 등 7개 서비스를 1차 진료 중심으로 묶었다.",
-   "source": "Saúde Digital News",
-   "url": "https://saudedigitalnews.com.br/17/12/2026/omint-saude-lanca-ecossistema-digital-para-apoiar-decisoes-empresariais-com-inteligencia-de-dados-e-gestao-integrada-da-saude/",
-   "collected_at": "2026-12-18T06:42:30+09:00",
-   "id": "BR-2026-12-17-2"
-  },
-  {
-   "country": "US",
-   "category": "investment",
-   "importance": "medium",
-   "date": "2026-12-17",
-   "title_ko": "美 엘립시스헬스, AI 임상 OS 시리즈B 7천만달러",
-   "summary_ko": "샌프란시스코 기반 엘립시스헬스가 CVS헬스벤처스와 세일즈포스 주도로 7천만 달러 시리즈B를 유치했다. AI 케어매니저 '세이지'를 확대하고 임상 경로 에이전트를 개발하며, 누적 투자액은 1억4,100만 달러다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/12/17/ellipsis-health-raises-70-million-series-b-ai-clinical-operating-system-continuous-care/",
-   "collected_at": "2026-12-21T06:42:02+09:00",
-   "id": "US-2026-12-17-1"
-  },
-  {
-   "country": "US",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-17",
-   "title_ko": "美 터프츠메디신·GE헬스케어, 10년 AI 영상 제휴",
-   "summary_ko": "터프츠메디신과 GE헬스케어가 영상 장비와 유지보수, AI 기반 영상 진단을 표준화하는 10년 제휴를 맺었다. 첫 3년간 영상의학·심장·신경·종양 분야 장비를 교체한다.",
-   "source": "HIT Consultant",
-   "url": "https://hitconsultant.net/2026/12/17/tufts-medicine-ge-healthcare-10-year-care-alliance-ai-powered-imaging/",
-   "collected_at": "2026-12-21T06:42:02+09:00",
-   "id": "US-2026-12-17-2"
-  },
-  {
-   "country": "GB",
-   "category": "investment",
-   "importance": "medium",
-   "date": "2026-12-17",
-   "title_ko": "英 Accurx, AI 스크라이브 업체 Tortus 인수",
-   "summary_ko": "영국 의료 소통 플랫폼 Accurx가 NHS 의사·엔지니어가 설립한 AI 스크라이브 기업 Tortus를 인수해 '엔드투엔드' 앰비언트 음성기술(AVT) 워크플로를 직접 보유하게 됐다. Tortus CEO와 팀이 합류하며 기존 NHS 계약은 유지된다. 거래 금액은 공개되지 않았다.",
-   "source": "HTN",
-   "url": "https://htn.co.uk/2026/12/17/accurx-acquires-tortus-in-move-to-own-end-to-end-ai-scribe-technology/",
-   "collected_at": "2026-12-21T06:42:02+09:00",
-   "id": "GB-2026-12-17-1"
-  },
-  {
-   "country": "GB",
-   "category": "investment",
-   "importance": "low",
-   "date": "2026-12-17",
-   "title_ko": "英 Noveva, 일차의료 IT업체 PCIT 인수",
-   "summary_ko": "Noveva Software Group이 잉글랜드 GP 진료소용 임상 도구를 만드는 Primary Care IT를 인수하며 일차의료 시장에 진출한다. PCIT는 EMIS Web·SystmOne·Medicus 연동 도구와 OneAnalytics 데이터 플랫폼, 신규 Nexus AI 제품을 보유했다. 기존 팀과 고객 관계는 유지된다.",
-   "source": "HTN",
-   "url": "https://htn.co.uk/2026/12/17/noveva-software-group-acquires-primary-care-it-extending-reach-into-general-practice/",
-   "collected_at": "2026-12-21T06:42:02+09:00",
-   "id": "GB-2026-12-17-2"
-  },
-  {
-   "country": "GB",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-17",
-   "title_ko": "英 리즈 교육병원, 음성 AI 도입 시장조사 개시",
-   "summary_ko": "리즈 교육병원 NHS 트러스트가 약 40만 파운드 규모 앰비언트 음성기술(AVT) 도입을 위해 2027년 3월 1일까지 시장 의견 수렴을 시작했다. 입찰 공고는 4월 19일 예정이며, 앞서 10월 응급실에서 Tortus 시범사업을 진행했다.",
-   "source": "HTN",
-   "url": "https://htn.co.uk/2026/12/17/ambient-voice-tech-market-engagement-launched-at-leeds-teaching-hospitals/",
-   "collected_at": "2026-12-21T06:42:02+09:00",
-   "id": "GB-2026-12-17-3"
-  },
-  {
-   "country": "KR",
-   "category": "policy",
-   "importance": "medium",
-   "date": "2026-12-17",
-   "title_ko": "복지부, 의사과학자 지원 확대…2029년까지 의료AI 인재 1천 명",
-   "summary_ko": "복지부와 한국보건산업진흥원이 의사과학자 육성 지원 확대를 발표했다. 6개 대학이 참여하는 5년 의료AI 교육 프로그램으로 2029년까지 전문인력 1천 명 이상 양성을 목표로 한다.",
-   "source": "Korea Biomedical Review",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34232",
-   "collected_at": "2026-12-21T06:42:02+09:00",
-   "id": "KR-2026-12-17-1"
-  },
-  {
-   "country": "AR",
-   "category": "policy",
-   "importance": "low",
-   "date": "2026-12-17",
-   "title_ko": "阿 부에노스아이레스, PAHO 디지털성숙도 모델 첫 적용",
-   "summary_ko": "부에노스아이레스시가 미주 최초로 PAHO의 보건정보시스템 성숙도 모델(MM-IS4H)을 도시 단위로 적용했다. 거버넌스·데이터·IT 등을 진단해 2030년까지의 로드맵을 마련했다.",
-   "source": "PAHO",
-   "url": "https://www.paho.org/es/noticias/17-12-2026-buenos-aires-marca-hito-regional-con-primera-aplicacion-modelo-madurez-digital",
-   "collected_at": "2026-12-23T06:42:49+09:00",
-   "id": "AR-2026-12-17-1"
-  },
-  {
-   "country": "AU",
-   "category": "company",
-   "importance": "low",
-   "date": "2026-12-17",
-   "title_ko": "豪 디지털헬스 2026 결산…AI 도입에서 상호운용·거버넌스로",
-   "summary_ko": "2026년은 호주 디지털헬스가 AI 도입에서 구현·상호운용·규제 단계로 넘어간 해로 평가됐다. 7월부터 병리·영상 보고서의 MHR 의무 공유가 시작됐고 NSW 통합 환자기록이 27개 병원에서 가동됐으나, 다수 시스템이 MHR 보안 기준을 못 맞춘 점은 한계로 꼽혔다.",
-   "source": "Pulse+IT",
-   "url": "https://www.pulseit.news/australian-digital-health/australia-2026-year-in-review-turning-ambition-into-delivery/",
-   "collected_at": "2026-12-25T06:43:07+09:00",
-   "id": "AU-2026-12-17-1"
   }
  ]
 }
